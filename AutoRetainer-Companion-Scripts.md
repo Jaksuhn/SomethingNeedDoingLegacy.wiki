@@ -1,6 +1,6 @@
-Description: Checks how much crystals you have and will stop when materials are low to not be able to craft and then turn multi back on. Meant for crafting repair mats via artisan quick synth
-Author: Curiou Salso
-Link: [discord](https://discord.com/channels/1162031769403543643/1162799234874093661/1162837829580230736)
+### Checks how much crystals you have and will stop when materials are low to not be able to craft and then turn multi back on. Meant for crafting repair mats via artisan quick synth  
+**Author**: Curiou Salso  
+**Link**: [discord](https://discord.com/channels/1162031769403543643/1162799234874093661/1162837829580230736)
 ```
 --new way to get vctarget
 VCtarget = 0
@@ -195,9 +195,9 @@ yield("/ays multi")
 
 ```
 
-Description: Send all retainers to do gc stuff, return home and turn multi back on
-Author: Curiou Salso
-Link: [discord](https://discord.com/channels/1162031769403543643/1162799234874093661/1164355152661184582)
+### Send all retainers to do gc stuff, return home and turn multi back on  
+**Author**: Curiou Salso  
+**Link**: [discord](https://discord.com/channels/1162031769403543643/1162799234874093661/1164355152661184582)
 ```
 --first turn on FC buffs
 chars = {
@@ -393,7 +393,7 @@ yield("/ays multi")
 yield("/pcraft stop")
 ```
 
-Description: Craft for xHxM in Artisan before resuming multi
+### Craft for xHxM in Artisan before resuming multi
 Author: Curiou Salso
 Link: [discord](https://discord.com/channels/1162031769403543643/1162799234874093661/1164363368228990976)
 ```
@@ -435,9 +435,9 @@ yield("<wait.5.0>")
 yield("/ays multi")
 ```
 
-Description: Craft x amount of items before resuming multi
-Author: Curiou Salso
-Link: [discord](https://discord.com/channels/1162031769403543643/1162799234874093661/1164982898026364998)
+### Craft x amount of items before resuming multi  
+**Author**: Curiou Salso  
+**Link**: [discord](https://discord.com/channels/1162031769403543643/1162799234874093661/1164982898026364998)
 ```
 --Code for checking for repair mats
 VCnum = GetItemCount(36170)
@@ -465,6 +465,6 @@ yield("<wait.5.0>")
 yield("/ays multi")
 ```
 
-Description: Reprice all retainer listings across characters before turning multi back on
-Author: Plotting Creeper
-Link: [github](https://github.com/plottingCreeper/FFXIV-scripts-and-macros/blob/main/SND/MarketBotty/MarketBotty.lua)
+### Reprice all retainer listings across characters before turning multi back on  
+**Author**: Plotting Creeper  
+**Link**: [github](https://github.com/plottingCreeper/FFXIV-scripts-and-macros/blob/main/SND/MarketBotty/MarketBotty.lua)
