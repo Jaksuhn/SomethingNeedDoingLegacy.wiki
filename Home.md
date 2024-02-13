@@ -4,7 +4,11 @@ If you're trying to find out what all is created here without having to dig thro
 
 This is meant to break down what is in each section/folder within the script, and have it visible all in one page.
 
-[Still a WIP, so please bare with me as I try this out]
+There are some scripts that might not be included in the main repo, you can find them at:
+
+[Plotting Creeper's Repo](https://github.com/plottingCreeper/FFXIV-scripts-and-macros/)
+[LTS's Repo](https://github.com/LTS-FFXIV/SNDScripts/)
+
 
 # Community Scripts
 
