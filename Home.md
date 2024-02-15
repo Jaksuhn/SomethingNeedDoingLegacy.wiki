@@ -6,7 +6,7 @@ This is meant to break down what is in each section/folder within the script, an
 
 There are some scripts that might not be included in the main repo, you can find them at:
 
-[Plotting Creeper's Repo](https://github.com/plottingCreeper/FFXIV-scripts-and-macros/)
+[plottingCreeper's Repo](https://github.com/plottingCreeper/FFXIV-scripts-and-macros/)
 
 [LTS's Repo](https://github.com/LTS-FFXIV/SNDScripts/)
 
@@ -40,7 +40,7 @@ There are some scripts that might not be included in the main repo, you can find
 
 ## Gathering
 
-* [Ocean Fishing Automated | Author - PlottingCreeper](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Gathering/AutoOceanFishing_McVaxius.lua) <-- Still a wip, but auto-ocean fishes for you, a lot of good qol features in here.
+* [Ocean Fishing Automated | Author - plottingCreeper](https://github.com/plottingCreeper/FFXIV-scripts-and-macros/blob/main/SND/FishingRaid.lua) <-- Mostly done, but more features are still being worked on.
 * [Auto Ocean Fishing | Author -  slurpe](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Gathering/AutoOceanFishing_slurpe.lua) <-- It teleport to Limsa then get a fishing spot, run to near by bell waiting for retainer. Then check is it on the boat yet once on the boat run to edge start casting
 * [Deluxe Ocean Fishing Char Swapping | Author -  MxVaxius](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Gathering/DeluxeOceanFishingCharSwapping_MxVaxius.lua)
 * [Diadem Reentry | Author -  Caeoltoiri](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Gathering/DiademReentry_Caeoltoiri.lua) <-- Diadem Re entry
