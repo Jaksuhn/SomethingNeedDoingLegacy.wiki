@@ -24,7 +24,7 @@ There are some scripts that might not be included in the main repo, you can find
 
 * [Craft Repair Kits](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/AutoRetainer%20Companions/CraftRepairMats_McVaxius.lua) <-- Checks how much crystals you have and will stop when materials are low to not be able to craft and then turn multi back on. Meant for crafting repair mats via artisan quick synth
 * [Retainer Reprice | Author -  McVaxius](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/AutoRetainer%20Companions/RetainerRepricer_McVaxius.lua) <-- Description: reprice all chars.
-* [Robust GC TurnIn | Author -  McVaxius](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/AutoRetainer%20Companions/RobustGCTurnIn_McVaxius.ini)
+* [Robust GC TurnIn | Author -  McVaxius](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/AutoRetainer%20Companions/RobustGCTurnIn_McVaxius.ini) <-- .ini file for the above link ^
 * [Simple GC TurnIn | Author -  McVaxius](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/AutoRetainer%20Companions/SimpleGCTurnIn.lua) <-- Send all retainers to do gc stuff, return home and turn multi back on
 * [Triple Triad Then Multi | Author -  McVaxius](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/AutoRetainer%20Companions/TripleTriadThenMulti_McVaxius.lua) <-- Run TT a bit before bed. make your own Vislands and use 1 radius for them.
 
