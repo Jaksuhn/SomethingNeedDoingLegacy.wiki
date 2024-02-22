@@ -10,6 +10,8 @@ There are some scripts that might not be included in the main repo, you can find
 
 [LTS's Repo](https://github.com/LTS-FFXIV/SNDScripts/)
 
+[/pcall spreadsheet, slowly being updated by me](https://docs.google.com/spreadsheets/d/1vj2ffgxBkYmfXM49fQG79Yg-6DGydT16kfQRpLZFEGw/edit?usp=sharing)
+
 
 # Community Scripts
 
