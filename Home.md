@@ -32,7 +32,9 @@ There are some scripts that might not be included in the main repo, you can find
 
 ## Dungeons
 
-* [Alexander - Burden of Father (A4n) Farming | Author -  LegendofIceman](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Dungeons/Alexander%20-%20Burden%20of%20Father%20(A4n)%20Farming.lua) <-- Meant to be used with [Idleshire Turnin](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/Idyllshire%20Turnin.lua), Farms Alexander - Burden of the Father (Normal) and collects raid pieces to turn into gear
+* [Alexander - Burden of Father (A4n) Farming [60 FPS]| Author -  LegendofIceman](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Dungeons/Alex%20-%20Burden%20of%20Father%20%5BA4N%5D%20--%2060fps%20Edition.lua) 
+* [Alexander - Burden of Father (A4n) Farming [15-30 FPS]| Author -  LegendofIceman](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Dungeons/Alex%20-%20Burden%20of%20Father%20%5BA4N%5D%20--%2015-30fps%20Edition.lua)
+<-- Meant to be used with [Idleshire Turnin](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/Idyllshire%20Turnin.lua), Farms Alexander - Burden of the Father (Normal) and collects raid pieces to turn into gear. 2 Different versions exist, that way if you want to run off a lower fps/can't run higher
 * [DutySupport (41) Stone Vigil | Author -  Burnz](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Dungeons/DutySupport_(41)_Stone%20Vigil_Burnz.lua) <-- Fully working Script for Auto Dungeons- Example is the Stone Vigil
 * [Generic Dungeon Solver | Author -  McVaxius](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Dungeons/GenericDungeonSolver_McVaxius.lua) <-- generic dungeon solver - very rough - just pseudocode for now
 * [Navmesh Follow | Author -  McVaxius](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Dungeons/NavmeshFollow_McVaxius.lua) <-- Navmesh follow. works alot better and i actually tested it. you will have to click rebuild navmesh yourself
