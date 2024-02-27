@@ -33,8 +33,8 @@ There are some scripts that might not be included in the main repo, you can find
 
 ## Dungeons
 
-* [Alexander - Burden of Father (A4n) Farming [60 FPS]| Author -  LegendofIceman](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Dungeons/Alex%20-%20Burden%20of%20Father%20%5BA4N%5D%20--%2060fps%20Edition.lua) 
-* [Alexander - Burden of Father (A4n) Farming [15-30 FPS]| Author -  LegendofIceman](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Dungeons/Alex%20-%20Burden%20of%20Father%20%5BA4N%5D%20--%2015-30fps%20Edition.lua)
+* [Alexander - Burden of Father (A4n) Farming [60 FPS]| Author -  Ice](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Dungeons/Alex%20-%20Burden%20of%20Father%20%5BA4N%5D%20--%2060fps%20Edition.lua) 
+* [Alexander - Burden of Father (A4n) Farming [15-30 FPS]| Author -  Ice](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Dungeons/Alex%20-%20Burden%20of%20Father%20%5BA4N%5D%20--%2015-30fps%20Edition.lua)
 <-- Meant to be used with [Idleshire Turnin](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/Idyllshire%20Turnin.lua), Farms Alexander - Burden of the Father (Normal) and collects raid pieces to turn into gear. 2 Different versions exist, that way if you want to run off a lower fps/can't run higher
 * [DutySupport (41) Stone Vigil | Author -  Burnz](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Dungeons/DutySupport_(41)_Stone%20Vigil_Burnz.lua) <-- Fully working Script for Auto Dungeons- Example is the Stone Vigil
 * [Generic Dungeon Solver | Author -  McVaxius](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Dungeons/GenericDungeonSolver_McVaxius.lua) <-- generic dungeon solver - very rough - just pseudocode for now
@@ -50,7 +50,7 @@ There are some scripts that might not be included in the main repo, you can find
 * [Deluxe Ocean Fishing Char Swapping | Author -  MxVaxius](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Gathering/DeluxeOceanFishingCharSwapping_MxVaxius.lua)
 * [Diadem Reentry | Author -  Caeoltoiri](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Gathering/DiademReentry_Caeoltoiri.lua) <-- Diadem Re entry
 * [Relic | Author -  gabibbomannaro](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Gathering/Relic.lua) <-- auto gather collectables for the miner or botanist relic steps
-* [Spearfishing Desynth | Author - LegendofIceman](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Gathering/Spearfishing%20Desynth.lua) <-- The script allows you to have it running a visland route (while spearfishing) and when you get to a certain inventory amount it will pause for you and proceed to desynth all your collectables.
+* [Spearfishing Desynth | Author - Ice](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Gathering/Spearfishing%20Desynth.lua) <-- The script allows you to have it running a visland route (while spearfishing) and when you get to a certain inventory amount it will pause for you and proceed to desynth all your collectables.
 
 ## Gold Saucer
 
@@ -75,5 +75,5 @@ There are some scripts that might not be included in the main repo, you can find
 
 * [Island Sanctuary Leveling | Author - Ice](https://github.com/Jaksuhn/SomethingNeedDoing/blob/c2c2d9ea9382c638c1c59b5b16f7b1710c682a46/Community%20Scripts/Quests%20And%20Levelling/Island%20Sanctuary%20-%20Leveling.lua)
 * [Limsa Aetherytes | Author - Slurpe](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Quests%20And%20Levelling/LimsaAetherytes_slurpe.lua) <--  
-* [Miner + Botanist Leveling in Diadem | Author - LegendofIceman](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Quests%20And%20Levelling/Miner%20%26%20Botanist%20Leveling%20Lua_LegendofIceman.lua) <-- Full automation of Diadem, to allow leveling of an item. You need to initially click the first item you want to gather here, but afterwards can just walk away.
+* [Miner + Botanist Leveling in Diadem | Author - Ice](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Quests%20And%20Levelling/Miner%20%26%20Botanist%20Leveling%20Lua_LegendofIceman.lua) <-- Full automation of Diadem, to allow leveling of an item. You need to initially click the first item you want to gather here, but afterwards can just walk away.
 * [Slupe Visland Config](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Quests%20And%20Levelling/slurpe's_visland_config.json) <-- A custom island config that Slurpe made
