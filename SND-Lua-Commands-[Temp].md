@@ -24,6 +24,7 @@ GetRecastTimeElapsed(UInt32 actionId)
 GetRealRecastTimeElapsed(UInt32 actionId)
 -- Example: GetRecastTimeElapsed(7514) -- if casting vercure, will track the current recast time
 ``` 
+
 ```lua
 -- Gets cast time of the spell you are currently casting
 -- actionID can be found w/ simple tweaks plugin, enable "Show ID -> Show Resolved Action ID", and hover over an action to get said ID
@@ -32,76 +33,117 @@ GetRealRecastTime(UInt32 actionId)
 -- Example: GetRealRecastTime(7514) -- if casting vercure, will track the cast time of vercure
 ```   
 
+```lua
 -- Checks to see how much time is left before you can cast another action/spell  
-   GetSpellCooldown(UInt32 actionId)  
-or GetRealSpellCooldown(UInt32 actionId)  
+GetSpellCooldown(UInt32 actionId)  
+GetRealSpellCooldown(UInt32 actionId)  
+```
 
+```lua
 -- Info here!  
-  GetSpellCooldownInt(UInt32 actionId)  
-  Example: GetSpellCooldownInt(24298) -- Kerachole [SGE AOE Mit]  
-  Example: yield("/e Spell CD: "..GetSpellCooldownInt(24298)) -- Echos back how much time is left on Kerachole [SGE AOE Mit]  
+GetSpellCooldownInt(UInt32 actionId)  
+-- Example: GetSpellCooldownInt(24298) -- Kerachole [SGE AOE Mit]  
+-- Example: yield("/e Spell CD: "..GetSpellCooldownInt(24298)) -- Echos back how much time is left on Kerachole [SGE AOE Mit]  
+```
 
+```lua
 -- Info here!  
 GetActionStackCount(Int32 maxStacks, UInt32 actionId)  
+```
 
+```lua
 -- Info here!  
 ExecuteAction(UInt32 actionId)  
+```
 
+```lua
 -- Info here!
 ExecuteGeneralAction(UInt32 actionId)  
+```
 
 ## Addon Commands  
 
+```lua
 -- Open the duty roulette associated w/ the number.   
 -- All values/numbers casn be found under the help section of SND in: Game Data -> Duty Roulette   
-  OpenRouletteDuty(Byte contentRouletteID)  
-Example: OpenRouletteDuty(6) -- Opens the duty finder directly to trial roulette  
+OpenRouletteDuty(Byte contentRouletteID)  
+-- Example: OpenRouletteDuty(6) -- Opens the duty finder directly to trial roulette  
+```
 
+```lua
 -- Info here!  
 OpenRegularDuty(UInt32 cfcID)  
+```
 
+```lua
 -- Info here!  
 SetDFLanguageJ(Boolean state)  
+```
 
+```lua
 -- Info here!  
 SetDFLanguageE(Boolean state)  
+```
 
+```lua
 -- Info here!  
 SetDFLanguageD(Boolean state)  
+```
 
+```lua
 -- Info here!  
 SetDFLanguageF(Boolean state)  
+```
 
+```lua
 -- Info here!  
 SetDFJoinInProgress(Boolean state)  
+```
 
+```lua
 -- Info here!  
 SetDFUnrestricted(Boolean state)  
+```
 
+```lua
 -- Info here!  
 SetDFLevelSync(Boolean state)  
+```
 
+```lua
 -- Info here!  
 SetDFMinILvl(Boolean state)  
+```
 
+```lua
 -- Info here!  
 SetDFSilenceEcho(Boolean state)  
+```
 
+```lua
 -- Info here!  
 SetDFExplorerMode(Boolean state)  
+```
 
+```lua
 -- Info here!  
 SetDFLimitedLeveling(Boolean state)  
+```
 
+```lua
 -- Info here!  
 Int32 GetDiademAetherGaugeBarCount()  
+```
 
+```lua
 -- Info here!  
 Boolean IsAddonVisible(String addonName)  
+```
 
+```lua
 -- Info here!  
 Boolean IsNodeVisible(String addonName, Int32 node, Int32 child1 = -1, Int32 child2 = -1)  
-
+```
 -- Info here!  
 Boolean IsAddonReady(String addonName)  
 
