@@ -9,8 +9,7 @@ Right now, it's all under one section. But slowly we'll get it transferred over 
 
 ```lua
 LeaveDuty()
-```
--- Leaves the duty that you are currently in, doesn't open any menus, just insta-leaves (as long as you're not in combat)  
+```-- Leaves the duty that you are currently in, doesn't open any menus, just insta-leaves (as long as you're not in combat)  
  
 ```lua
 TeleportToGCTown()
