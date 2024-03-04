@@ -21,7 +21,7 @@ TeleportToGCTown()
 ```lua
 -- Checks to see how much time as passed while casting that action.
 -- actionID can be found w/ simple tweaks plugin, enable 
--- "Show ID -> Show Resolved Action ID", and hover over an action to get said ID
+  -- "Show ID -> Show Resolved Action ID", and hover over an action to get said ID
 GetRecastTimeElapsed(UInt32 actionId)
 GetRealRecastTimeElapsed(UInt32 actionId)
 -- Example: GetRecastTimeElapsed(7514) -- if casting vercure, will track the current recast time
@@ -29,7 +29,8 @@ GetRealRecastTimeElapsed(UInt32 actionId)
 
 ```lua
 -- Gets cast time of the spell you are currently casting
--- actionID can be found w/ simple tweaks plugin, enable "Show ID -> Show Resolved Action ID", and hover over an action to get said ID
+-- actionID can be found w/ simple tweaks plugin
+  -- enable "Show ID -> Show Resolved Action ID", and hover over an action to get said ID
 GetRecastTime(UInt32 actionId)   
 GetRealRecastTime(UInt32 actionId) 
 -- Example: GetRealRecastTime(7514) -- if casting vercure, will track the cast time of vercure
