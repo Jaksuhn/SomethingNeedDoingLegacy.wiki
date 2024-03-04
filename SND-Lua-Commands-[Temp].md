@@ -10,110 +10,109 @@ Right now, it's all under one section. But slowly we'll get it transferred over 
 -- Leaves the duty that you are currently in, doesn't open any menus, just insta-leaves (as long as you're not in combat)  
 LeaveDuty()
 
--- Teleports you to the Aetherite of your Grand Company 
-
+-- Teleports you to the Aetherite of your Grand Company   
 TeleportToGCTown()
 
--- Checks to see how much time as passed while casting that action.
--- actionID can be found w/ simple tweaks plugin, enable "Show ID -> Show Resolved Action ID", and hover over an action to get said ID
-   GetRecastTimeElapsed(UInt32 actionId)
-or GetRealRecastTimeElapsed(UInt32 actionId)
-Example: GetRecastTimeElapsed(7514) -- if casting vercure, will track the current recast time
+-- Checks to see how much time as passed while casting that action.  
+-- actionID can be found w/ simple tweaks plugin, enable "Show ID -> Show Resolved Action ID", and hover over an action to get said ID  
+   GetRecastTimeElapsed(UInt32 actionId)  
+or GetRealRecastTimeElapsed(UInt32 actionId)  
+Example: GetRecastTimeElapsed(7514) -- if casting vercure, will track the current recast time  
 
--- Gets cast time of the spell you are currently casting
--- actionID can be found w/ simple tweaks plugin, enable "Show ID -> Show Resolved Action ID", and hover over an action to get said ID
-   GetRecastTime(UInt32 actionId)
-or GetRealRecastTime(UInt32 actionId)
-Example: GetRealRecastTime(7514) -- if casting vercure, will track the cast time of vercure
+-- Gets cast time of the spell you are currently casting  
+-- actionID can be found w/ simple tweaks plugin, enable "Show ID -> Show Resolved Action ID", and hover over an action to get said ID  
+   GetRecastTime(UInt32 actionId)   
+or GetRealRecastTime(UInt32 actionId)  
+Example: GetRealRecastTime(7514) -- if casting vercure, will track the cast time of vercure  
 
--- Checks to see how much time is left before you can cast another action/spell
-   GetSpellCooldown(UInt32 actionId)
-or GetRealSpellCooldown(UInt32 actionId)
+-- Checks to see how much time is left before you can cast another action/spell  
+   GetSpellCooldown(UInt32 actionId)  
+or GetRealSpellCooldown(UInt32 actionId)  
 
--- Info here!
-  GetSpellCooldownInt(UInt32 actionId)
-  Example: GetSpellCooldownInt(24298) -- Kerachole [SGE AOE Mit]
-  Example: yield("/e Spell CD: "..GetSpellCooldownInt(24298)) -- Echos back how much time is left on Kerachole [SGE AOE Mit]
+-- Info here!  
+  GetSpellCooldownInt(UInt32 actionId)  
+  Example: GetSpellCooldownInt(24298) -- Kerachole [SGE AOE Mit]  
+  Example: yield("/e Spell CD: "..GetSpellCooldownInt(24298)) -- Echos back how much time is left on Kerachole [SGE AOE Mit]  
 
--- Info here!
-GetActionStackCount(Int32 maxStacks, UInt32 actionId)
+-- Info here!  
+GetActionStackCount(Int32 maxStacks, UInt32 actionId)  
 
--- Info here!
-ExecuteAction(UInt32 actionId)
-
--- Info here!
-ExecuteGeneralAction(UInt32 actionId)
-
-## Addon Commands
-
--- Open the duty roulette associated w/ the number. 
--- All values/numbers casn be found under the help section of SND in: Game Data -> Duty Roulette 
-  OpenRouletteDuty(Byte contentRouletteID)
-Example: OpenRouletteDuty(6) -- Opens the duty finder directly to trial roulette
+-- Info here!  
+ExecuteAction(UInt32 actionId)  
 
 -- Info here!
-OpenRegularDuty(UInt32 cfcID)
+ExecuteGeneralAction(UInt32 actionId)  
 
--- Info here!
-SetDFLanguageJ(Boolean state)
+## Addon Commands  
 
--- Info here!
-SetDFLanguageE(Boolean state)
+-- Open the duty roulette associated w/ the number.   
+-- All values/numbers casn be found under the help section of SND in: Game Data -> Duty Roulette   
+  OpenRouletteDuty(Byte contentRouletteID)  
+Example: OpenRouletteDuty(6) -- Opens the duty finder directly to trial roulette  
 
--- Info here!
-SetDFLanguageD(Boolean state)
+-- Info here!  
+OpenRegularDuty(UInt32 cfcID)  
 
--- Info here!
-SetDFLanguageF(Boolean state)
+-- Info here!  
+SetDFLanguageJ(Boolean state)  
 
--- Info here!
-SetDFJoinInProgress(Boolean state)
+-- Info here!  
+SetDFLanguageE(Boolean state)  
 
--- Info here!
-SetDFUnrestricted(Boolean state)
+-- Info here!  
+SetDFLanguageD(Boolean state)  
 
--- Info here!
-SetDFLevelSync(Boolean state)
+-- Info here!  
+SetDFLanguageF(Boolean state)  
 
--- Info here!
-SetDFMinILvl(Boolean state)
+-- Info here!  
+SetDFJoinInProgress(Boolean state)  
 
--- Info here!
-SetDFSilenceEcho(Boolean state)
+-- Info here!  
+SetDFUnrestricted(Boolean state)  
 
--- Info here!
-SetDFExplorerMode(Boolean state)
+-- Info here!  
+SetDFLevelSync(Boolean state)  
 
--- Info here!
-SetDFLimitedLeveling(Boolean state)
+-- Info here!  
+SetDFMinILvl(Boolean state)  
 
--- Info here!
-Int32 GetDiademAetherGaugeBarCount()
+-- Info here!  
+SetDFSilenceEcho(Boolean state)  
 
--- Info here!
-Boolean IsAddonVisible(String addonName)
+-- Info here!  
+SetDFExplorerMode(Boolean state)  
 
--- Info here!
-Boolean IsNodeVisible(String addonName, Int32 node, Int32 child1 = -1, Int32 child2 = -1)
+-- Info here!  
+SetDFLimitedLeveling(Boolean state)  
 
--- Info here!
-Boolean IsAddonReady(String addonName)
+-- Info here!  
+Int32 GetDiademAetherGaugeBarCount()  
 
--- Info here!
-String GetToastNodeText(Int32 index, Int32[] nodeNumbers)
+-- Info here!  
+Boolean IsAddonVisible(String addonName)  
 
--- Info here!
-String GetNodeText(Int32 index, Int32[] nodeNumbers)
+-- Info here!  
+Boolean IsNodeVisible(String addonName, Int32 node, Int32 child1 = -1, Int32 child2 = -1)  
 
--- Info here!
-String GetSelectStringText(Int32 index)
+-- Info here!  
+Boolean IsAddonReady(String addonName)  
 
--- Info here!
-String GetSelectIconStringText(Int32 index)
+-- Info here!  
+String GetToastNodeText(Int32 index, Int32[] nodeNumbers)  
 
--- Info here!
-Int32 GetNodeListCount(String addonName)
+-- Info here!  
+String GetNodeText(Int32 index, Int32[] nodeNumbers)  
 
+-- Info here!  
+String GetSelectStringText(Int32 index)  
+
+-- Info here!  
+String GetSelectIconStringText(Int32 index)  
+
+-- Info here!  
+Int32 GetNodeListCount(String addonName)  
+  
 
 ## Character State Commands
 
