@@ -7,15 +7,15 @@ Right now, it's all under one section. But slowly we'll get it transferred over 
 
 ## Action Commands
 
--- Leaves the duty that you are currently in, doesn't open any menus, just insta-leaves (as long as you're not in combat)  
 ```lua
 LeaveDuty()
 ```
-
--- Teleports you to the Aetherite of your Grand Company   
+-- Leaves the duty that you are currently in, doesn't open any menus, just insta-leaves (as long as you're not in combat)  
+ 
 ```lua
 TeleportToGCTown()
 ```
+-- Teleports you to the Aetherite of your Grand Company  
 
 -- Checks to see how much time as passed while casting that action.  
 -- actionID can be found w/ simple tweaks plugin, enable "Show ID -> Show Resolved Action ID", and hover over an action to get said ID  
