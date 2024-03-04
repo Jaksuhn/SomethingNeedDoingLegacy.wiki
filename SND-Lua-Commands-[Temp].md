@@ -17,11 +17,14 @@ LeaveDuty()
 TeleportToGCTown()
 ```  
 
--- Checks to see how much time as passed while casting that action.  
--- actionID can be found w/ simple tweaks plugin, enable "Show ID -> Show Resolved Action ID", and hover over an action to get said ID  
+* Checks to see how much time as passed while casting that action.  
+* actionID can be found w/ simple tweaks plugin, enable "Show ID -> Show Resolved Action ID", and hover over an action to get said ID  
 ```lua
-   GetRecastTimeElapsed(UInt32 actionId)  
-or GetRealRecastTimeElapsed(UInt32 actionId)  
+GetRecastTimeElapsed(UInt32 actionId)
+```
+```lua
+GetRealRecastTimeElapsed(UInt32 actionId)
+```
 Example: GetRecastTimeElapsed(7514) -- if casting vercure, will track the current recast time  
 ```
 
