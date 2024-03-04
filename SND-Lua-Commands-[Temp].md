@@ -45,7 +45,8 @@ GetRealSpellCooldown(UInt32 actionId)
 -- Info here!  
 GetSpellCooldownInt(UInt32 actionId)  
 -- Example: GetSpellCooldownInt(24298) -- Kerachole [SGE AOE Mit]  
--- Example: yield("/e Spell CD: "..GetSpellCooldownInt(24298)) -- Echos back how much time is left on Kerachole [SGE AOE Mit]  
+-- Example: yield("/e Spell CD: "..GetSpellCooldownInt(24298)) 
+  -- Echos back how much time is left on Kerachole [SGE AOE Mit]  
 ```
 
 ```lua
@@ -146,140 +147,229 @@ Boolean IsAddonVisible(String addonName)
 -- Info here!  
 Boolean IsNodeVisible(String addonName, Int32 node, Int32 child1 = -1, Int32 child2 = -1)  
 ```
+
+```lua
 -- Info here!  
 Boolean IsAddonReady(String addonName)  
+```
 
+```lua
 -- Info here!  
 String GetToastNodeText(Int32 index, Int32[] nodeNumbers)  
+```
 
+```lua
 -- Info here!  
 String GetNodeText(Int32 index, Int32[] nodeNumbers)  
+```
 
+```lua
 -- Info here!  
 String GetSelectStringText(Int32 index)  
+```
 
+```lua
 -- Info here!  
 String GetSelectIconStringText(Int32 index)  
+```
 
+```lua
 -- Info here!  
 Int32 GetNodeListCount(String addonName)  
-  
+```
 
 ## Character State Commands
 
+```lua
 -- Info here!
 Boolean IsPlayerAvailable()
+```
 
+```lua
 -- Info here!
 Boolean HasStatus(String statusName)
+```
 
+```lua
 -- Info here!
 Boolean HasStatusID(UInt32[] statusIDs)
+```
 
+```lua
 -- Info here!
 UInt32 GetStatusStackCount(UInt32 statusID)
+```
 
+```lua
 -- Info text here when I get the second
 Single GetStatusTimeRemaining(UInt32 statusID)
+```
 
+```lua
 -- Info here!
 UInt32 GetStatusSourceID(UInt32 statusID)
+```
 
+```lua
 -- Info here!
 Boolean GetCharacterCondition(Int32 flagID, Boolean hasCondition = True)
+```
 
+```lua
 -- Info here!
 String GetCharacterName(Boolean includeWorld = False)
+```
 
+```lua
 -- Info here!
 Boolean IsInZone(Int32 zoneID)
+```
 
+```lua
 -- Info here!
 Boolean IsLocalPlayerNull()
+```
 
+```lua
 -- Info here!
 Boolean IsPlayerDead()
+```
 
+```lua
 -- Info here!
 Boolean IsPlayerCasting()
+```
 
+```lua
 -- Info here!
 Boolean IsMoving()
+```
 
+```lua
 -- Info here!
 Boolean IsPlayerOccupied()
+```
 
+```lua
 -- Info here!
 UInt32 GetGil()
+```
 
+```lua
 -- Info here!
 UInt32 GetClassJobId()
+```
 
+```lua
 -- Info here!
 Single GetPlayerRawXPos(String character = )
+```
 
+```lua
 -- Info here!
 Single GetPlayerRawYPos(String character = )
+```
 
+```lua
 -- Info here!
 Single GetPlayerRawZPos(String character = )
+```
 
+```lua
 -- Info here!
 Int32 GetLevel(Int32 expArrayIndex = =1)
+```
 
+```lua
 -- Info here!
 Byte GetPlayerGC()
+```
 
+```lua
 -- Info here!
 Int32 GetFCRank()
+```
 
+```lua
 -- Info here!
 String GetFCGrandCompany()
+```
 
+```lua
 -- Info here!
 Int32 GetFCOnlineMembers()
+```
 
+```lua
 -- Info here!
 Int32 GetFCTotalMembers()
+```
 
+```lua
 -- Info here!
 Void RequestAchievementProgress(UInt32 id)
+```
 
+```lua
 -- Info here!
 UInt32 GetRequestedAchievementProgress()
+```
 
+```lua
 -- Info here!
 UInt32 GetCurrentBait()
+```
 
+```lua
 -- Info here!
 Uint16 GetLimitBreakCurrentValue()
+```
 
+```lua
 -- Info here!
 UInt32 GetLimitBreakBarValue()
+```
 
+```lua
 -- Info here!
 Byte GetLimitBreakBarCount()
+```
 
+```lua
 -- Info here!
 UInt32 GetPenaltyTimeRemainingInMinutes()
+```
 
+```lua
 -- Info here!
 Byte GetMaelstromGCRank()
+```
 
+```lua
 -- Info here!
 Byte GetFlamesGCRank()
+```
 
+```lua
 -- Info here!
 Byte GetAddersGCRank()
+```
 
+```lua
 -- Info here!
 Void SetMaelstromGCRank(Byte rank)
+```
 
+```lua
 -- Info here!
 Void SetFlamesGCRank(Byte rank)
+```
 
+```lua
 -- Info here!
 Void SetAddersGCRank(Byte rank)
+```
+
 
 ## Crafting Commands
 
@@ -289,27 +379,40 @@ Void SetAddersGCRank(Byte rank)
 
 ## Entity State Commands
 
+```lua
 -- Info here!
 Single GetDistanceToPoint(Single x, Single y, Single z)
+```
 
+```lua
 -- Info here!
 Single GetTargetName()
+```
 
+```lua
 -- Info here!
 Single GetTargetRawXPos()
+```
 
+```lua
 -- Info here!
 Single GetTargetRawYPos()
+```
 
+```lua
 -- Info here!
 Single GetTargetRawZPos()
+```
 
+```lua
 -- Info here!
 Boolean IsTargetCasting()
+```
 
+```lua
 -- Info here!
 UInt32 GetTargetActionID()
-
+```
 -- Info here!
 UInt32 GetTargetUsedActionID()
 
