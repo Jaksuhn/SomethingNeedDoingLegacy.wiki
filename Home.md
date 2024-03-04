@@ -6,6 +6,12 @@ This is meant to break down what is in each section/folder within the script, an
 
 There are some scripts that might not be included in the main repo, you can find them at:
 
+## Directory
+* [Community Scripts](https://github.com/Jaksuhn/SomethingNeedDoing/wiki/Community-Scripts)
+* [SND List of LUA Commands](https://github.com/Jaksuhn/SomethingNeedDoing/wiki/SND-Lua-Commands)
+
+## Other Repo's 
+
 [plottingCreeper's Repo](https://github.com/plottingCreeper/FFXIV-scripts-and-macros/)
 
 [LTS's Repo](https://github.com/LTS-FFXIV/SNDScripts/)
