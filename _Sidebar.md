@@ -11,7 +11,7 @@
 * [Misc](https://github.com/Jaksuhn/SomethingNeedDoing/wiki/Community-Scripts#misc)
 * [Quest/Leveling](https://github.com/Jaksuhn/SomethingNeedDoing/wiki/Community-Scripts#quest--leveling-wip)
 
-### [SND Lua Commands](https://github.com/Jaksuhn/SomethingNeedDoing/wiki/SND-Lua-Commands-%5BTemp%5D)
+### [SND Lua Commands](https://github.com/Jaksuhn/SomethingNeedDoing/wiki/SND-Lua-Commands)
 * [Action Commands](https://github.com/Jaksuhn/SomethingNeedDoing/wiki/SND-Lua-Commands-%5BTemp%5D#action-commands)
 * [Addon Commands](https://github.com/Jaksuhn/SomethingNeedDoing/wiki/SND-Lua-Commands-%5BTemp%5D#addon-commands)
 * [Character State](https://github.com/Jaksuhn/SomethingNeedDoing/wiki/SND-Lua-Commands-%5BTemp%5D#character-state-commands)
