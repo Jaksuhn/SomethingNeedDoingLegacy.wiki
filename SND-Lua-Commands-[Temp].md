@@ -423,7 +423,7 @@ UInt32 GetTargetUsedActionID()
 ```lua
 -- Info here!
 Single GetTargetHP()
-```lua
+```
 
 ```lua
 -- Info here!
