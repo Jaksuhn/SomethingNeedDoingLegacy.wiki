@@ -414,433 +414,716 @@ Boolean IsTargetCasting()
 -- Info here!
 UInt32 GetTargetActionID()
 ```
+
+```lua
 -- Info here!
 UInt32 GetTargetUsedActionID()
+```
 
+```lua
 -- Info here!
 Single GetTargetHP()
+```lua
 
+```lua
 -- Info here!
 Single GetTargetMaxHP()
+```
 
+```lua
 -- Info here!
 Single GetTargetHPP()
+```
 
+```lua
 -- Info here!
 Single GetTargetRotation()
+```
 
+```lua
 -- Info here!
 Nullable`1 GetTargetObjectKind()
+```
 
+```lua
 -- Info here!
 Nullable`1 GetTargetSubKind()
+```
 
+```lua
 -- Info here!
 Void TargetClosestEnemy(Single distance = 0)
+```
 
+```lua
 -- Info here!
 Void ClearTarget()
+```
 
+```lua
 -- Info here!
 Single GetDistanceToTarget()
+```
 
+```lua
 -- Info here!
 String GetFocusTargetName()
+```
 
+```lua
 -- Info here!
 Single GetFocusTargetRawXPos()
+```
 
+```lua
 -- Info here!
 Single GetFocusTargetRawYPos()
+```
 
+```lua
 -- Info here!
 Single GetFocusTargetRawZPos()
+```
 
+```lua
 -- Info here!
 Boolean IsFocusTargetCasting()
+```
 
+```lua
 -- Info here!
 UInt32 GetFocusTargetActionID()
+```
 
+```lua
 -- Info here!
 UInt32 GetFocusTargetUsedActionID()
+```
 
+```lua
 -- Info here!
 UInt32 GetFocusTargetHP()
+```
 
+```lua
 -- Info here!
 UInt32 GetFocusTargetMaxHP() 
+```
 
+```lua
 -- Info here!
 UInt32 GetFocusTargetHPP()
+```
 
+```lua
 -- Info here!
 UInt32 GetFocusTargetRotation()
+```
 
+```lua
 -- Info here!
 Void ClearFocusTarget()
+```
 
+```lua
 -- Info here!
 Single GetDistanceToFocusTarget()
+```
 
+```lua
 -- Info here!
 Single GetObjectRawXPos(String name)
+```
 
+```lua
 -- Info here!
 Single GetObjectRawYPos(String name)
+```
 
+```lua
 -- Info here!
 Single GetObjectRawZPos(String name)
+```
 
+```lua
 -- Info here!
 Boolean IsObjectCasting(String name)
+```
 
+```lua
 -- Info here!
 UInt32 GetObjectActionID(String name)
+```
 
+```lua
 -- Info here!
 UInt32 GetObjectUsedActionID(String name)
+```
 
+```lua
 -- Info here!
 UInt32 GetObjectHP(String name)
+```
 
+```lua
 -- Info here!
-UInt32 GetObjectMaxHP(String name)
+UInt32GetObjectMaxHP(String name)
+```
 
+```lua
 -- Info here!
 UInt32 GetObjectHPP(String name)
+```
 
+```lua
 -- Info here!
 UInt32 GetObjectRotation(String name)
+```
 
 ## Inventory Commands
 
+```lua
 -- Info here!
 Int32 GetItemCount(Int32 itemID, Boolean includeHQ = True)
+```
 
+```lua
 -- Info here!
 Int32 GetInventoryFreeSlotCount()
+```
 
 ## IPC Commands
 
+```lua
 -- Info here!
 Nullable`1 PandoraGetFeatureEnabled(String feature)
+```
 
+```lua
 -- Info here!
 Nullable`1 PandoraGetFeatureConfigEnabled(String feature, String config)
+```
 
+```lua
 -- Info here!
 Void PandoraSetFeatureState(String feature, String config)
+```
 
+```lua
 -- Info here!
 Void PandoraSetFeatureConfigState(String feature, String config, Boolean State)
+```
 
+```lua
 -- Info here!
 Void PandoraPauseFeature(String feature, Int32 ms)
+```
 
+```lua
 -- Info here!
 Void SetAutoHookState(Boolean State)
+```
 
+```lua
 -- Info here!
 Void SetAutoHookGigState(Boolean state)
+```
 
+```lua
 -- Info here!
 Void SetAutoHookGigSize(Int32 size)
+```
 
+```lua
 -- Info here!
 Void SetAutoHookGigSpeed(Int32 speed)
+```
 
+```lua
 -- Info here!
 Void SetAutoHookPreset(Spring preset)
+```
 
+```lua
 -- Info here!
 Void UseAutoHookAnonymousPreset(String preset)
+```
 
+```lua
 -- Info text here when I get the second
 Void DeletedSelectedAutoHookPreset()
+```
 
+```lua
 -- Info text here when I get the second
 Void DeleteAllAutoHookAnonymousPresets()
+```
 
+```lua
 -- Info text here when I get the second
 Boolean DeliverooIsTurnInRunning()
+```
 
+```lua
 -- Info text here when I get the second
 Boolean IsVislandRouteRunning()
+```
 
+```lua
 -- Info text here when I get the second
 Boolean NavIsReady()
+```
 
+```lua
 -- Info text here when I get the second
 Single NavBuildProgress()
+```
 
+```lua
 -- Info text here when I get the second
 Void NavReload()
+```
 
+```lua
 -- Info text here when I get the second
 Void NavRebuild()
+```
 
+```lua
 -- Info text here when I get the second
 Void NavPathfind(Single x, Single y, Single z, Boolean fly)
+```
 
+```lua
 -- Info text here when I get the second
 Boolean NavIsAutoLoad()
+```
 
+```lua
 -- Info text here when I get the second
 Void NavSetAutoLoad(Boolean state)
+```
 
+```lua
 -- Info text here when I get the second
 Nullable`1 QueryMeshNearestPointX(Single x, Single y, Single z, Single halfExtentXZ, Single halfExtentY)
+```
 
+```lua
 -- Info text here when I get the second
 Nullable`1 QueryMeshNearestPointY(Single x, Single y, Single z, Single halfExtentXZ, Single halfExtentY)
+```
 
+```lua
 -- Info text here when I get the second
 Nullable`1 QueryMeshNearestPointZ(Single x, Single y, Single z, Single halfExtentXZ, Single halfExtentY)
+```
 
+```lua
 -- Info text here when I get the second
 Nullable`1 QueryMeshPointOnFloorX(Single x, Single y, Single z, Single halfExtentXZ)
+```
 
+```lua
 -- Info text here when I get the second
 Nullable`1 QueryMeshPointOnFloorY(Single x, Single y, Single z, Single halfExtentXZ)
+```
 
+```lua
 -- Info text here when I get the second
 Nullable`1 QueryMeshPointOnFloorZ(Single x, Single y, Single z, Single halfExtentXZ)
+```
 
+```lua
 -- Info text here when I get the second
 Void PathMoveTo(Single x,Single y, Single z, Boolean Fly)
+```
 
+```lua
 -- Info text here when I get the second
 Void PathStop()
+```
 
+```lua
 -- Info text here when I get the second
 Boolean PathIsRunning()
+```
 
+```lua
 -- Info text here when I get the second
 Int32 PathNumWaypoints()
+```
 
+```lua
 -- Info text here when I get the second
 Boolean PathGetMovementAllowed(Boolean state)
+```
 
+```lua
 -- Info text here when I get the second
 Void PathSetMovementAllowed(Boolean state)
+```
 
+```lua
 -- Info text here when I get the second
 Boolean PathGetAlignCamera()
+```
 
+```lua
 -- Info text here when I get the second
 Void PathSetAlignCamera()
+```
 
+```lua
 -- Info text here when I get the second
 Single PathGetTolerance()
+```
 
+```lua
 -- Info text here when I get the second
 Void PathSetTolerance(Single t)
+```
 
+```lua
 -- Info text here when I get the second
 Void PathfindAndMoveTo(Single x, Single y, Single z, Boolean fly)
+```
 
+```lua
 -- Info text here when I get the second
 Boolean PathfindInProgress()
+```
 
+```lua
 -- Info text here when I get the second
 Void ARSetSuppressed(Boolean state)
+```
 
+```lua
 -- Info text here when I get the second
 List`1 ARGetRegisteredCharacters()
+```
 
+```lua
 -- Info text here when I get the second
 List`1 ARGetRegisteredEnabledCharacters()
+```
 
+```lua
 -- Info text here when I get the second
 List`1 ARGetRegisteredRetainers()
+```
 
+```lua
 -- Info text here when I get the second
 List`1 ARGetRegisteredEnabledRetainers()
+```
 
+```lua
 -- Info text here when I get the second
 Boolean ARAnyWaitingToBeProcessed(Boolean allCharacters = False)
+```
 
+```lua
 -- Info text here when I get the second
 Boolean ARRetainersWaitingToBeProcessed(Boolean allCharacters = False)
+```
 
+```lua
 -- Info text here when I get the second
 Boolean ARSubsWaitingToBeProcessed(Boolean allCharacters = False)
+```
 
+```lua
 -- Info text here when I get the second
 Void PauseYesAlready()
+```
 
+```lua
 -- Info text here when I get the second
 Void RestoreYesAlready()
+```
+
 
 ## Quest Commands
 
+```lua
 -- Info text here when I get the second
 Boolean IsQuestAccepted(Uint16 id)
+```
 
+```lua
 -- Info text here when I get the second
 Boolean IsQuestCompleted(Uint16 id)
+```
 
+```lua
 -- Info text here when I get the second
 Byte GetQuestSequence(Uint16 id)
+```
 
+```lua
 -- Info text here when I get the second
 Nullable`1 GetQuestIDByName(String name)
+```
+
 
 ## System Commands
 
+```lua
 -- Info text here when I get the second
 String GetClipboard()
+```
 
+```lua
 -- Info text here when I get the second
 Void SetClipboard(String text) 
+```
 
+```lua
 -- ... Pretty self explanitory. Crashes the game for you (WHY... idk)
 Void CrashTheGame()
+```
 
+```lua
 -- Info Text Here
 Void LogInfo(String text)
+```
 
+```lua
 -- Info Text Here
 Void LogDebug(String text)
+```
 
+```lua
 -- Info Text Here
 Void LogVerbose(String text)
+```
+
 
 ## World State Commands
 
+```lua
 -- Info text here when I get the second
 Int32 GetZoneID()
+```
 
+```lua
 -- Info text here when I get the second
 Single GetFlagXCoord()
+```
 
+```lua
 -- Info text here when I get the second
 Single GetFlagYCoord()
+```
 
+```lua
 -- Info text here when I get the second
 Single GetFlagZone()
+```
 
+```lua
 -- Info text here when I get the second
 Byte GetActiveWeatherID()
+```
 
+```lua
 -- Info text here when I get the second
 Int64 GetCurrentEorzeaTimestamp()
+```
 
+```lua
 -- Info text here when I get the second
 Int32 GetCurrentEorzeaSecond()
+```
 
+```lua
 -- Info text here when I get the second
 Int32 GetCurrentEorzeaMinute()
+```
 
+```lua
 -- Info text here when I get the second
 Int32 GetCurrentEorzeaHour()
+```
 
+```lua
 -- Info text here when I get the second
 List`1 GetActiveFates()
+```
 
+```lua
 -- Info text here when I get the second
 Uint16 GetNearestFate()
+```
 
+```lua
 -- Info text here when I get the second
 Boolean IsInFate()
+```
 
+```lua
 -- Info text here when I get the second
 Single GetFateDuration(Uint16 fateID)
+```
 
+```lua
 -- Info text here when I get the second
 Single GetFateHangInCount(Uint16 fateID)
+```
 
+```lua
 -- Info text here when I get the second
 Single GetFateLocationX(Uint16 fateID)
+```
 
+```lua
 -- Info text here when I get the second
 Single GetFateLocationY(Uint16 fateID)
+```
 
+```lua
 -- Info text here when I get the second
 Single GetFateLocationZ(Uint16 fateID)
+```
 
+```lua
 -- Info text here when I get the second
 Single GetContentTimeLeft()
+```
 
+```lua
 -- Info text here when I get the second
 UInt32 GetCurrentOceanFishingRoute()
+```
 
+```lua
 -- Info text here when I get the second
 Byte GetCurrentOceanFishingTimeofDay()
+```
 
+```lua
 -- Info text here when I get the second
 Int32 GetCurrentOceanFishingStatus()
+```
 
+```lua
 -- Info text here when I get the second
 Byte GetCurrentOceanFishingZone()
+```
 
+```lua
 -- Info text here when I get the second
 Single GetCurrentOceanFishingZoneTimeLeft()
+```
 
+```lua
 -- Info text here when I get the second
 UInt32 GetCurrentOceanFishingTimeOffset()
+```
 
+```lua
 -- Info text here when I get the second
 UInt32 GetCurrentOceanFishingWeatherID()
+```
 
+```lua
 -- Info text here when I get the second
 Boolean OceanFishingIsSpectralActive()
+```
 
+```lua
 -- Info text here when I get the second
 UInt32 GetCurrentOceanFishingMission1Type()
+```
 
+```lua
 -- Info text here when I get the second
 UInt32 GetCurrentOceanFishingMission2Type()
+```
 
+```lua
 -- Info text here when I get the second
 UInt32 GetCurrentOceanFishingMission3Type()
+```
 
+```lua
 -- Info text here when I get the second
 Byte GetCurrentOceanFishingMission1Goal() 
+```
 
+```lua
 -- Info text here when I get the second
 Byte GetCurrentOceanFishingMission2Goal()
+```
 
+```lua
 -- Info text here when I get the second
 Byte GetCurrentOceanFishingMission3Goal()
+```
 
+```lua
 -- Info text here when I get the second
 String GetCurrentOceanFishingMission1Name()
+```
 
+```lua
 -- Info text here when I get the second
 String GetCurrentOceanFishingMission2Name()
+```
 
+```lua
 -- Info text here when I get the second
 String GetCurrentOceanFishingMission3Name()
+```
 
+```lua
 -- Info text here when I get the second
 UInt32 GetCurrentOceanFishingMission1Progress()
+```
 
+```lua
 -- Info text here when I get the second
 UInt32 GetCurrentOceanFishingMission2Progress()
+```
 
+```lua
 -- Info text here when I get the second
 UInt32 GetCurrentOceanFishingMission3Progress()
+```
 
+```lua
 -- Info text here when I get the second
 UInt32 GetCurrentOceanFishingPoints()
+```
 
+```lua
 -- Info text here when I get the second
 UInt32 GetCurrentOceanFishingScore()
+```
 
+```lua
 -- Info text here when I get the second
 UInt32 GetCurrentOceanFishingTotalScore()
+```
 
+```lua
 -- Info text here when I get the second
 Single GetAccursedHoardRawX()
+```
 
+```lua
 -- Info text here when I get the second
 Single GetAccursedHoardRawY()
+```
 
+```lua
 -- Info text here when I get the second
 Single GetAccursedHoardRawZ()
+```
 
+```lua
 -- Info text here when I get the second
 List`1 GetNearbyObjectNames(Single distance = 0, Byte objectKind = 0)
-
+```
