@@ -25,14 +25,17 @@ GetRecastTimeElapsed(UInt32 actionId)
 ```lua
 GetRealRecastTimeElapsed(UInt32 actionId)
 ```
-Example: GetRecastTimeElapsed(7514) -- if casting vercure, will track the current recast time  
-```
+-> Example: GetRecastTimeElapsed(7514) -- if casting vercure, will track the current recast time  
 
--- Gets cast time of the spell you are currently casting  
--- actionID can be found w/ simple tweaks plugin, enable "Show ID -> Show Resolved Action ID", and hover over an action to get said ID  
-   GetRecastTime(UInt32 actionId)   
-or GetRealRecastTime(UInt32 actionId)  
-Example: GetRealRecastTime(7514) -- if casting vercure, will track the cast time of vercure  
+* Gets cast time of the spell you are currently casting  
+* actionID can be found w/ simple tweaks plugin, enable "Show ID -> Show Resolved Action ID", and hover over an action to get said ID  
+```lua
+GetRecastTime(UInt32 actionId)   
+```
+```lua
+or GetRealRecastTime(UInt32 actionId) 
+``` 
+-> Example: GetRealRecastTime(7514) -- if casting vercure, will track the cast time of vercure  
 
 -- Checks to see how much time is left before you can cast another action/spell  
    GetSpellCooldown(UInt32 actionId)  
