@@ -1,6 +1,6 @@
 # About SND
 
-### [Community Scripts](https://github.com/Jaksuhn/SomethingNeedDoing/wiki/Community-Scripts#community-scripts)
+### [Community Scripts](https://github.com/Jaksuhn/SomethingNeedDoing/wiki/Community-Scripts)
 * [Allagan Tools](https://github.com/Jaksuhn/SomethingNeedDoing/wiki/Community-Scripts#allagan-tools-companions)
 * [Autoretainer Companions](https://github.com/Jaksuhn/SomethingNeedDoing/wiki#autoretainer-companions)
 * [Dungeons](https://github.com/Jaksuhn/SomethingNeedDoing/wiki#dungeons)
