@@ -8,7 +8,8 @@ Right now, it's all under one section. But slowly we'll get it transferred over 
 ## Action Commands
 
 ```lua
--- Leaves the duty that you are currently in, doesn't open any menus, just insta-leaves (as long as you're not in combat)
+-- Leaves the duty that you are currently in, doesn't open any menus, just insta-leaves 
+-- (as long as you're not in combat)
 LeaveDuty()
 ```
   
@@ -19,7 +20,8 @@ TeleportToGCTown()
 
 ```lua
 -- Checks to see how much time as passed while casting that action.
--- actionID can be found w/ simple tweaks plugin, enable "Show ID -> Show Resolved Action ID", and hover over an action to get said ID
+-- actionID can be found w/ simple tweaks plugin, enable 
+-- "Show ID -> Show Resolved Action ID", and hover over an action to get said ID
 GetRecastTimeElapsed(UInt32 actionId)
 GetRealRecastTimeElapsed(UInt32 actionId)
 -- Example: GetRecastTimeElapsed(7514) -- if casting vercure, will track the current recast time
