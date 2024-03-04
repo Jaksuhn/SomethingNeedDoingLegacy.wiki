@@ -7,10 +7,12 @@ Right now, it's all under one section. But slowly we'll get it transferred over 
 
 ## Action Commands
 
--- Leaves the duty that you are currently in, doesn't open any menus, just insta-leaves (as long as you're not in combat)\n
+-- Leaves the duty that you are currently in, doesn't open any menus, just insta-leaves (as long as you're not in combat)
+
 LeaveDuty()
 
 -- Teleports you to the Aetherite of your Grand Company 
+
 TeleportToGCTown()
 
 -- Checks to see how much time as passed while casting that action.
