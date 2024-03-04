@@ -13,7 +13,9 @@ LeaveDuty()
 ```
 
 -- Teleports you to the Aetherite of your Grand Company   
+```
 TeleportToGCTown()
+```
 
 -- Checks to see how much time as passed while casting that action.  
 -- actionID can be found w/ simple tweaks plugin, enable "Show ID -> Show Resolved Action ID", and hover over an action to get said ID  
