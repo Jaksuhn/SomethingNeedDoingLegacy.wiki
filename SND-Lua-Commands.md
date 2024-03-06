@@ -282,6 +282,9 @@ Single GetPlayerRawZPos(String character = )
 ```lua
 -- Info here!
 Int32 GetLevel(Int32 expArrayIndex = =1)
+-- Example: CurrentLevel = GetLevel()
+-- yield("/e Current Level = "..CurrentLevel)
+-- spits back your current level in echo chat
 ```
 
 ```lua
