@@ -61,6 +61,8 @@ VariableNameHere = GetNodeText("_ToDoList", 17, 2)
 yield("/e Get Node Text: "..VariableNameHere)
 ```
 
+# Nested Node Text
+
 Lets say that there is a text that's hidden with a node (in this case, it's node 8, and it's reading the description of the quest)
 
 ![image](https://github.com/Jaksuhn/SomethingNeedDoing/assets/103514618/1bb639dc-4a62-41af-80cf-3a6c68ced9aa)
