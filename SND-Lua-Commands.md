@@ -159,6 +159,7 @@ Boolean IsAddonReady(String addonName)
 String GetToastNodeText(Int32 index, Int32[] nodeNumbers)  
 ```
 
+[GetNodeText Guide](https://github.com/Jaksuhn/SomethingNeedDoing/wiki/How-to-read-UI-Nodes)
 ```lua
 -- Used for reading text from game UI windows. Addon name needs to be in "quotes". Supports nested text nodes. Use the Node List in addon inspector, and the index you want is in [1] square brackets at the start of the line.  
 String GetNodeText(Int32 index, Int32[] nodeNumbers)  
