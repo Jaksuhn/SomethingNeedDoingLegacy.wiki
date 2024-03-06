@@ -30,4 +30,24 @@ when you click on the UI of your choice, it'll pop up with a couple of dropdowns
 
 Hovering over the greens will make it pop up a box that associates w/ that node. 
 
-![image](https://github.com/Jaksuhn/SomethingNeedDoing/assets/103514618/26727736-0977-4167-be78-d45586a2b7e8)
+![image](https://github.com/Jaksuhn/SomethingNeedDoing/assets/103514618/79b745a9-2394-4b68-ba1c-0e83ebb6c396)
+
+If I wanted to directly pull this directly to a chat echo, the command would be:
+```lua
+yield("/e Get Node Text: "..GetNodeText("ContentsFinder", 46))
+```
+
+This will output to the chat 
+```
+Get Node Text: Reaper
+```
+![image](https://github.com/Jaksuhn/SomethingNeedDoing/assets/103514618/e6721652-4050-4b97-abd0-e0b19956f8c7)
+
+If you want to assign this to a value to reference, it would be:
+```lua
+VariableNameHere = GetNodeText("ContentsFinder", 46)
+yield("/e Get Node Text: "..VariableNameHere)
+```
+
+And this would make it to where you can reference it as well.
+
