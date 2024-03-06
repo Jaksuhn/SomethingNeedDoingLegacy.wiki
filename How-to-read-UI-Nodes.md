@@ -4,6 +4,10 @@ OKAY. This is kinda complicated in it's own right, so bear with us.
 
 Getting a node text can be both... easy and hard in a way. 
 
+Quick Shortcuts in this:
+
+# Getting the text off a single node
+
 1: you will want to install "SimpleTweaks" this is because you can you the debugger from here. 
 
 2: You will want to type in the following:
