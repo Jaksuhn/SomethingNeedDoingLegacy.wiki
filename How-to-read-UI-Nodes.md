@@ -14,7 +14,7 @@ Getting a node text can be both... easy and hard in a way.
 
 3: On the left bar, click on "UI Debugging"  
 This will pull up A LOT of info to dig through, but we'll focus only on 2 parts here:  
-  -> 1: Loaded Units
+  -> 1: Loaded Units  
   -> 2: Focused Units  
 Loaded Units will show all the UI elements that exist in the game  
 Focused Units will show whichever UI element that you are currently clicked on
