@@ -9,7 +9,7 @@ Then that means that this is a function for the submenu within the one above it
 
 # Quick Links  
 * [Character Window](https://github.com/Jaksuhn/SomethingNeedDoing/wiki/PCall-Documentation#character-window)
-* [Duty Actions](https://github.com/Jaksuhn/SomethingNeedDoing/wiki/PCall-Documentation/_edit#duty-actions)
+* [Duty Actions](https://github.com/Jaksuhn/SomethingNeedDoing/wiki/PCall-Documentation#duty-actions)
 
 ## Character Window
 All the in's/outs of your character window/information
