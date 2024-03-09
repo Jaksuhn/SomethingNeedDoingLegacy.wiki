@@ -7,6 +7,10 @@ If you see this symbol below
 
 Then that means that this is a function for the submenu within the one above it 
 
+# Quick Links  
+* [Character Window](https://github.com/Jaksuhn/SomethingNeedDoing/wiki/PCall-Documentation#character-window)
+* [Duty Actions](https://github.com/Jaksuhn/SomethingNeedDoing/wiki/PCall-Documentation/_edit#duty-actions)
+
 ## Character Window
 All the in's/outs of your character window/information
 
@@ -37,3 +41,8 @@ All the in's/outs of your character window/information
 ### Sync Gear  
 `/pcall Character True 15`
 
+## Duty Actions  
+### Single Button/Right Action
+`/pcall _ActionContents True 9 0`  
+### Double Button/Left Action
+`/pcall _ActionContents True 9 1`
