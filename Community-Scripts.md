@@ -4,9 +4,9 @@ There are some scripts that might not be included in the main repo, you can find
 
 [plottingCreeper's Repo](https://github.com/plottingCreeper/FFXIV-scripts-and-macros/)
 
-[LTS's Repo](https://github.com/elijabesu/ffxiv-scripts/)
+[LTS's Repo](https://github.com//LTS-FFXIV/SNDScripts/)
 
-[elijabesu's Repo](https://github.com/LTS-FFXIV/SNDScripts/)
+[elijabesu's Repo](https://github.com/elijabesu/ffxiv-script/)
 
 [/pcall spreadsheet, slowly being updated by me](https://docs.google.com/spreadsheets/d/1vj2ffgxBkYmfXM49fQG79Yg-6DGydT16kfQRpLZFEGw/edit?usp=sharing)
 
