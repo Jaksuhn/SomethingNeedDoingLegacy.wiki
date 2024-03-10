@@ -196,7 +196,7 @@ Boolean HasStatus(String statusName)
 
 ```lua
 -- Info here!
-Boolean HasStatusID(UInt32[] statusIDs)
+Boolean HasStatusId(UInt32[] statusIDs)
 ```
 
 ```lua
