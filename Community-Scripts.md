@@ -35,10 +35,10 @@ There are some scripts that might not be included in the main repo, you can find
 
 ## Gathering
 
+* [Auto Collectables - Single Run | Author - LeafFriend, Em](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Gathering/AutoCollectables_SingleRun.lua)  <-- General collectables script for MIN/BTN, based on auto gather collectables for the miner or botanist relic steps from Em
 * [Auto Ocean Fishing | Author -  slurpe](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Gathering/AutoOceanFishing_slurpe.lua) <-- It teleport to Limsa then get a fishing spot, run to near by bell waiting for retainer. Then check is it on the boat yet once on the boat run to edge start casting
 * [Deluxe Ocean Fishing Char Swapping | Author -  MxVaxius](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Gathering/DeluxeOceanFishingCharSwapping_MxVaxius.lua)
 * [Diadem Reentry | Author -  Caeoltoiri](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Gathering/DiademReentry_Caeoltoiri.lua) <-- Diadem Re entry
-* [Ocean Fishing Automated | Author - plottingCreeper](https://github.com/plottingCreeper/FFXIV-scripts-and-macros/blob/main/SND/FishingRaid.lua) <-- Mostly done, but more features are still being worked on.
 * [Relic | Author -  gabibbomannaro](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Gathering/Relic.lua) <-- auto gather collectables for the miner or botanist relic steps
 * [Spearfishing Desynth | Author - Ice](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Gathering/Spearfishing%20Desynth.lua) <-- The script allows you to have it running a visland route (while spearfishing) and when you get to a certain inventory amount it will pause for you and proceed to desynth all your collectables.
 
@@ -49,18 +49,21 @@ There are some scripts that might not be included in the main repo, you can find
 
 ## Misc
 
-* [AutoBuyChocoboSkills | Author - McVaxius](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/AutoBuyChocoboSkills_McVaxius.lua) <-- while keeping companion window open and on skil tab itwill auto buy from the healer path.
+* [Auto Buy Chocobo Skills | Author - McVaxius](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/AutoBuyChocoboSkills_McVaxius.lua) <-- while keeping companion window open and on skil tab itwill auto buy from the healer path.
+* [Buy SEAL BUFFS | Author - McVaxius](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/buySEALBUFFS_McVaxius.lua)
 * [Deep Dungeon Intuition Farm | Author - Ice](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/Deep%20Dungeon%20Inuition%20Farm.lua)
 * [Gathering & Planting](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/Gather%20%26%20Plant.lua) <-- Quick and dirty Gather/Plant script.
 * [Gil Trade | Author - Em](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/GilTrade.txt) <-- Start the macro and go make a sandwich and your alt has 50M. Requires Pandora's Box Auto Numerics
 * [Idyllshire Turnin](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/Idyllshire%20Turnin.lua) <-- To be used in tangent with [Alexander - Burden of Father (A4n) Farming](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Dungeons/Alexander%20-%20Burden%20of%20Father%20(A4n)%20Farming.lua), this will take you to Idylleshire, turn in the raid materials -> gear, then turn then into your GC
-* [Jokes](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/Jokes.lua) <-- It's a jokes script, I hope you like dad jokes!
 * [Moonward Gear Automation](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/Moonward%20Gear%20Automation.txt) <-- Buys moonward gear from J'laskhai, so you won't have to do the menu-ing
 * [MovementChecking | Author - McVaxius](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/MovementChecking_McVaxius.lua) <-- Better movement checking maybe if you have lots of visland stops
 * [NonLuaLeves | Author - McVaxius](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/NonLuaLeves_McVaxius.txt) <-- regularsnd macro for weekly leves. requires some yesalready config
 * [Place Housing Items From Storage | Author - Em](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/PlaceHousingItemsFromStorage.txt) <-- If you ever relocate and don't want to click 400 times to place items from your storage for Makeplace
-* [buy SEAL BUFFS | Author - McVaxius](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/buySEALBUFFS_McVaxius.lua)
 * [update FC points | Author - McVaxius](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/updateFCpoints_McVaxius.lua) <-- purpose to update allgan tools with all your FC points from all of your FCs
+
+## Jokes/Misc 
+* [Dad Joke Script](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/Jokes.lua) <-- It's a jokes script, I hope you like dad jokes!
+* [Leylines Speach](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/Leylines%20Speech.lua) <-- You rememebr that meme speach about the BLM placing their Leylines?... yeah it's that.
 
 ## Quest & Leveling [WIP]
 
