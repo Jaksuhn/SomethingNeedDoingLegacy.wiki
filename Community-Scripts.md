@@ -28,17 +28,17 @@ There are some scripts that might not be included in the main repo, you can find
 ## Dungeons
 
 * [Alexander - Burden of Father (A4n) Farming [15+ FPS]| Author -  Ice](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Dungeons/Alex%20Burden%20of%20Father%20%5BA4N%5D%20Farm.lua)  <-- Meant to be used with [Idleshire Turnin](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/Idyllshire%20Turnin.lua), Farms Alexander - Burden of the Father (Normal) and collects raid pieces to turn into gear. Now all fps in one script
-* [DutySupport (41) Stone Vigil | Author -  Burnz](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Dungeons/DutySupport_(41)_Stone%20Vigil_Burnz.lua) <-- Fully working Script for Auto Dungeons- Example is the Stone Vigil
 * [Arbitrary Dungeon Solver | Author -  McVaxius](https://github.com/Jaksuhn/SomethingNeedDoing/tree/master/Community%20Scripts/Dungeons/arbitrary%20duty%20solver) <-- A generic dungeon solver. Requires a bit of setup to work but, had a couple of dungeons/trials built into it. Read the [List of duties/instructions](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Dungeons/arbitrary%20duty%20solver/list%20of%20duties%20and%20instructions.txt) to understand how to set it up. 
-* [Navmesh Follow | Author -  McVaxius](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Dungeons/NavmeshFollow_McVaxius.lua) <-- Navmesh follow. works alot better and i actually tested it. you will have to click rebuild navmesh yourself
+* [DutySupport (41) Stone Vigil | Author -  Burnz](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Dungeons/DutySupport_(41)_Stone%20Vigil_Burnz.lua) <-- Fully working Script for Auto Dungeons- Example is the Stone Vigil
 * [Follow Specific Player Visland | Author -  McVaxius](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Dungeons/followSpecificPlayerVisland_McVaxius.lua) <-- Hackier Visland Follow because navmesh isnt ready yet
+* [Navmesh Follow | Author -  McVaxius](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Dungeons/NavmeshFollow_McVaxius.lua) <-- Navmesh follow. works alot better and i actually tested it. you will have to click rebuild navmesh yourself
 
 ## Gathering
 
-* [Ocean Fishing Automated | Author - plottingCreeper](https://github.com/plottingCreeper/FFXIV-scripts-and-macros/blob/main/SND/FishingRaid.lua) <-- Mostly done, but more features are still being worked on.
 * [Auto Ocean Fishing | Author -  slurpe](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Gathering/AutoOceanFishing_slurpe.lua) <-- It teleport to Limsa then get a fishing spot, run to near by bell waiting for retainer. Then check is it on the boat yet once on the boat run to edge start casting
 * [Deluxe Ocean Fishing Char Swapping | Author -  MxVaxius](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Gathering/DeluxeOceanFishingCharSwapping_MxVaxius.lua)
 * [Diadem Reentry | Author -  Caeoltoiri](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Gathering/DiademReentry_Caeoltoiri.lua) <-- Diadem Re entry
+* [Ocean Fishing Automated | Author - plottingCreeper](https://github.com/plottingCreeper/FFXIV-scripts-and-macros/blob/main/SND/FishingRaid.lua) <-- Mostly done, but more features are still being worked on.
 * [Relic | Author -  gabibbomannaro](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Gathering/Relic.lua) <-- auto gather collectables for the miner or botanist relic steps
 * [Spearfishing Desynth | Author - Ice](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Gathering/Spearfishing%20Desynth.lua) <-- The script allows you to have it running a visland route (while spearfishing) and when you get to a certain inventory amount it will pause for you and proceed to desynth all your collectables.
 
