@@ -17,26 +17,20 @@ There are some scripts that might not be included in the main repo, you can find
 * [RefreshFC Points](https://github.com/xicemanx95/SomethingNeedDoing/blob/master/Community%20Scripts/Allagan%20Tools%20Companions/RefreshFCPoints_McVaxius.lua) <-- Opens up the FC Menu
 
 ## AutoRetainer Companions
-* [ArtisanCraftFor X Time | Author - McVaxius](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/AutoRetainer%20Companions/ArtisanCraftForXTime_McVaxius.lua) <-- Craft for xHxM in Artisan before resuming multi
-
 * [ArtisanCraft X Items | Author - McVaxius](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/AutoRetainer%20Companions/ArtisanCraftXItems_McVaxius.lua) <-- Craft x amount of items before resuming multi
-
+* [ArtisanCraftFor X Time | Author - McVaxius](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/AutoRetainer%20Companions/ArtisanCraftForXTime_McVaxius.lua) <-- Craft for xHxM in Artisan before resuming multi
 * [Craft Repair Kits](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/AutoRetainer%20Companions/CraftRepairMats_McVaxius.lua) <-- Checks how much crystals you have and will stop when materials are low to not be able to craft and then turn multi back on. Meant for crafting repair mats via artisan quick synth
-* [Retainer Reprice | Author -  McVaxius](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/AutoRetainer%20Companions/RetainerRepricer_McVaxius.lua) <-- Description: reprice all chars.
 * [Robust GC TurnIn | Author -  McVaxius](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/AutoRetainer%20Companions/RobustGCTurnIn_McVaxius.ini) <-- .ini file for the above link ^
-* [Simple GC TurnIn | Author -  McVaxius](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/AutoRetainer%20Companions/SimpleGCTurnIn.lua) <-- Send all retainers to do gc stuff, return home and turn multi back on
 * [Simple GC TurnIn V2](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/AutoRetainer%20Companions/SimpleGCTurnInV2.lua)
+* [Simple GC TurnIn | Author -  McVaxius](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/AutoRetainer%20Companions/SimpleGCTurnIn.lua) <-- Send all retainers to do gc stuff, return home and turn multi back on
 * [Triple Triad Then Multi | Author -  McVaxius](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/AutoRetainer%20Companions/TripleTriadThenMulti_McVaxius.lua) <-- Run TT a bit before bed. make your own Vislands and use 1 radius for them.
 
 ## Dungeons
 
-* [Alexander - Burden of Father (A4n) Farming [15+ FPS]| Author -  Ice](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Dungeons/Alex%20Burden%20of%20Father%20%5BA4N%5D%20Farm.lua)
-<-- Meant to be used with [Idleshire Turnin](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/Idyllshire%20Turnin.lua), Farms Alexander - Burden of the Father (Normal) and collects raid pieces to turn into gear. Now all fps in one script
+* [Alexander - Burden of Father (A4n) Farming [15+ FPS]| Author -  Ice](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Dungeons/Alex%20Burden%20of%20Father%20%5BA4N%5D%20Farm.lua)  <-- Meant to be used with [Idleshire Turnin](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/Idyllshire%20Turnin.lua), Farms Alexander - Burden of the Father (Normal) and collects raid pieces to turn into gear. Now all fps in one script
 * [DutySupport (41) Stone Vigil | Author -  Burnz](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Dungeons/DutySupport_(41)_Stone%20Vigil_Burnz.lua) <-- Fully working Script for Auto Dungeons- Example is the Stone Vigil
-* [Generic Dungeon Solver | Author -  McVaxius](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Dungeons/GenericDungeonSolver_McVaxius.lua) <-- generic dungeon solver - very rough - just pseudocode for now
+* [Arbitrary Dungeon Solver | Author -  McVaxius](https://github.com/Jaksuhn/SomethingNeedDoing/tree/master/Community%20Scripts/Dungeons/arbitrary%20duty%20solver) <-- A generic dungeon solver. Requires a bit of setup to work but, had a couple of dungeons/trials built into it. Read the [List of duties/instructions](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Dungeons/arbitrary%20duty%20solver/list%20of%20duties%20and%20instructions.txt) to understand how to set it up. 
 * [Navmesh Follow | Author -  McVaxius](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Dungeons/NavmeshFollow_McVaxius.lua) <-- Navmesh follow. works alot better and i actually tested it. you will have to click rebuild navmesh yourself
-* [Trial Farmer | Author -  McVaxius.Lua](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Dungeons/Trial_Farmer_McVaxius.lua) <-- party farm trial
-* [Trial Farmer | Author -  MxVaxius.ini](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Dungeons/Trial_Farmer_MxVaxius.ini) <-- .ini file for the above ^
 * [Follow Specific Player Visland | Author -  McVaxius](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Dungeons/followSpecificPlayerVisland_McVaxius.lua) <-- Hackier Visland Follow because navmesh isnt ready yet
 
 ## Gathering
