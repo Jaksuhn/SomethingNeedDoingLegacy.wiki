@@ -380,9 +380,125 @@ Void SetAddersGCRank(Byte rank)
 
 ## Crafting Commands
 
--- EDITORS NOTE:
--- Skipping this for now... just cause artisan exist
--- Will come back to later, but also just use artisan
+```lua
+-- Info here!
+Boolean IsCrafting()
+```
+
+```lua
+-- Info here!
+Boolean IsNotCrafting()
+```
+
+```lua
+-- Info here!
+Boolean IsCollectable()
+```
+
+```lua
+-- Info here!
+String GetCondition(Boolean lower = True)
+```
+
+```lua
+-- Info here!
+Int32 GetProgress()
+```
+
+```lua
+-- Info here!
+Int32 GetMaxProgress()
+```
+
+```lua
+-- Info here!
+Boolean HasMaxProgress()
+```
+
+```lua
+-- Info here!
+Int32 GetQuality()
+```
+
+```lua
+-- Info here!
+Int32 GetMaxQuality()
+```
+
+```lua
+-- Info here!
+Boolean HasMaxQuality()
+```
+
+```lua
+-- Info here!
+Int32 GetDurability()
+```
+
+```lua
+-- Info here!
+Int32 GetMaxDurability()
+```
+
+```lua
+-- Info here!
+Int32 GetCp()
+```
+
+```lua
+-- Info here!
+Int32 GetMaxCp()
+```
+
+```lua
+-- Info here!
+Int32 GetGp()
+```
+
+```lua
+-- Info here!
+Int32 GetMaxGP()
+```
+
+```lua
+-- Info here!
+Int32 GetStep()
+```
+
+```lua
+-- Info here!
+Int32 GetStep()
+```
+
+```lua
+-- Info here!
+Int32 GetPercentHQ()
+```
+
+```lua
+-- Info here!
+Boolean NeedsRepair(Single below = 0)
+```
+
+```lua
+-- Info here!
+Boolean CanExtractMateria(Single within = 100)
+```
+
+```lua
+-- Info here!
+Boolean HasStats(UInt32 craftsmanship, UInt32 control, UInt32 cp)
+```
+
+```lua
+-- Info here!
+UInt32 GetProgressIncrease(UInt32 actionID)
+```
+
+```lua
+-- Info here!
+UInt32 GetQualityIncrease(UInt32 actionID)
+```
 
 ## Entity State Commands
 
