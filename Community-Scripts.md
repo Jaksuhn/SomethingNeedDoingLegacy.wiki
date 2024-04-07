@@ -44,6 +44,7 @@ There are some scripts that might not be included in the main repo, you can find
 
 ## Gold Saucer
 
+* [TripleTriadSeller | Author - UcanPatates](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Gold%20Saucer/TripleTriadSeller_UcanPatates.lua) <-- this one Sells all your accumulated cards with one click #
 * [MGF Farming | Author - McVaxius](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Gold%20Saucer/MGFFarming_McVaxius.lua) <-- this one starts the missions and exits and repeats based on specified #
 * [MGFMooching | Author - McVaxius](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Gold%20Saucer/MGFMooching_McVaxius.lua) <-- this is so if your doing it with multiple chars you can setup the sync. start the mooching scripts before the farming script
 
