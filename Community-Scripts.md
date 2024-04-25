@@ -8,6 +8,8 @@ There are some scripts that might not be included in the main repo, you can find
 
 [elijabesu's Repo](https://github.com/elijabesu/ffxiv-scripts/)
 
+[UcanPatates's Repo](https://github.com/UcanPatatess/SND-FullAuto)
+
 [/pcall spreadsheet, slowly being updated by me](https://docs.google.com/spreadsheets/d/1vj2ffgxBkYmfXM49fQG79Yg-6DGydT16kfQRpLZFEGw/edit?usp=sharing)
 
 # Community Scripts
@@ -41,6 +43,12 @@ There are some scripts that might not be included in the main repo, you can find
 * [Diadem Reentry | Author -  Caeoltoiri](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Gathering/DiademReentry_Caeoltoiri.lua) <-- Diadem Re entry
 * [Relic | Author -  gabibbomannaro](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Gathering/Relic.lua) <-- auto gather collectables for the miner or botanist relic steps
 * [Spearfishing Desynth | Author - Ice](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Gathering/Spearfishing%20Desynth.lua) <-- The script allows you to have it running a visland route (while spearfishing) and when you get to a certain inventory amount it will pause for you and proceed to desynth all your collectables.
+* [Diadem V2 | Author - Ice - UcanPatates ](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Gathering/Diadem%20Navmesh%20V2.lua) <-- A SND Lua script that allows you to loop through and maximize the amount of points that you can get in a timespan. 
+    This includes (but limited to)
+        -> Aethercannon Usage 
+        -> Fully Automated Gathering 
+        -> Using skills on the proper node 
+        -> More dynamic pathing (to hopefully prevent everyone looking as botty)
 
 ## Gold Saucer
 
