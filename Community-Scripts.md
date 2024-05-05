@@ -49,6 +49,7 @@ There are some scripts that might not be included in the main repo, you can find
         -> Fully Automated Gathering 
         -> Using skills on the proper node 
         -> More dynamic pathing (to hopefully prevent everyone looking as botty)
+* [DiademFishing | Author - UcanPatates ](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Gathering/DiademFishing.lua) <-- A SND Lua script that allows you to fish in diadem
 
 ## Gold Saucer
 
