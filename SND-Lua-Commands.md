@@ -14,7 +14,7 @@ LeaveDuty()
 ```
   
 ```lua
--- Teleports you to the Aetherite of your Grand Company 
+-- Teleports you to the Aetheryte of your Grand Company 
 TeleportToGCTown() 
 ```  
 
