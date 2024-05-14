@@ -976,7 +976,7 @@ Boolean IsQuestAccepted(Uint16 id)
 
 ```lua
 -- Info text here when I get the second
-Boolean IsQuestCompleted(Uint16 id)
+Boolean IsQuestComplete(Uint16 id)
 ```
 
 ```lua
