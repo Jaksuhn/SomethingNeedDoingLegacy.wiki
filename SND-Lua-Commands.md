@@ -20,7 +20,7 @@ Void TeleportToGCTown (Boolean useTickets = False)
 -- Checks to see how much time as passed while casting that action.
 -- actionID can be found w/ simple tweaks plugin, enable 
   -- "Show ID -> Show Resolved Action ID", and hover over an action to get said ID
-Single GetRecastTimeElapsed (UInt32 actionId) 
+Single GetRecastTimeElapsed(UInt32 actionId) 
 GetRealRecastTimeElapsed(UInt32 actionId)
 -- Example: GetRecastTimeElapsed(7514) -- if casting vercure, will track the current recast time
 ```
@@ -60,47 +60,47 @@ Void ExecuteGeneralAction (UInt32 actionID)
 ```lua
 -- Open the duty roulette associated w/ the number.   
 -- All values/numbers casn be found under the help section of SND in: Game Data -> Duty Roulette 
-Void OpenRouletteDuty (Byte contentRouletteID)
+Void OpenRouletteDuty(Byte contentRouletteID)
 -- Example: OpenRouletteDuty(6) -- Opens the duty finder directly to trial roulette   
 ```
 ```lua
-Void OpenRegularDuty (UInt32 cfcID) 
+Void OpenRegularDuty(UInt32 cfcID) 
 ```
 ```lua
-Void SelectDuty (UInt32 dutyCode) 
+Void SelectDuty(UInt32 dutyCode) 
 ```
 ```lua
-Void SetDFLanguageJ (Boolean state) 
+Void SetDFLanguageJ(Boolean state) 
 ```
 ```lua
-Void SetDFLanguageE (Boolean state) 
+Void SetDFLanguageE(Boolean state) 
 ```
 ```lua
-Void SetDFLanguageD (Boolean state) 
+Void SetDFLanguageD(Boolean state) 
 ```
 ```lua
-Void SetDFLanguageF (Boolean state) 
+Void SetDFLanguageF(Boolean state) 
 ```
 ```lua
 Void SetDF JoinInProgress (Boolean state) 
 ```
 ```lua
-Void SetDFUnrestricted (Boolean state) 
+Void SetDFUnrestricted(Boolean state) 
 ```
 ```lua
-Void SetDFLevelSync (Boolean state) 
+Void SetDFLevelSync(Boolean state) 
 ```
 ```lua
-Void SetDFMinILvl (Boolean state) 
+Void SetDFMinILvl(Boolean state) 
 ```
 ```lua
-Void SetDFSilenceEcho (Boolean state) 
+Void SetDFSilenceEcho(Boolean state) 
 ```
 ```lua
-Void SetDFExplorer Mode (Boolean state) 
+Void SetDFExplorerMode(Boolean state) 
 ```
 ```lua
-Void SetDFLimitedLeveling (Boolean state) 
+Void SetDFLimitedLeveling(Boolean state) 
 ```
 ```lua
 Int32 GetDiademAetherGaugeBarCount() 
@@ -161,16 +161,16 @@ UInt32 GetStatusStackCount (UInt32 statusID)
 Single GetStatusTimeRemaining (UInt32 statusID)
 ```
 ```lua
-UInt32 GetStatusSourceID (UInt32 statusID)
+UInt32 GetStatusSourceID(UInt32 statusID)
 ```
 ```lua
-Boolean GetCharacterCondition (Int32 flagID, Boolean hasCondition = True) 
+Boolean GetCharacterCondition(Int32 flagID, Boolean hasCondition = True) 
 ```
 ```lua
-String GetCharacter Name (Boolean include World = False)
+String GetCharacterName(Boolean include World = False)
 ```
 ```lua
-Boolean IsInZone (Int32 zoneID)
+Boolean IsInZone(Int32 zoneID)
 ```
 ```lua
 Boolean IsLocalPlayerNull()
@@ -209,7 +209,7 @@ UInt32 GetMaxMP()
 Single GetPlayerRawXPos(String character = )
 ```
 ```lua
-Single GetPlayerRawYPos (String character = ) 
+Single GetPlayerRawYPos(String character = ) 
 ```
 ```lua
 Single GetPlayerRawZPos(String character = ) 
@@ -221,13 +221,13 @@ Int32 GetLevel(Int32 expArrayIndex = -1)
 -- spits back your current level in echo chat
 ```
 ```lua
-Byte GetPlayerGC () 
+Byte GetPlayerGC() 
 ```
 ```lua
 Int32 GetFCRank()
 ```
 ```lua
-String GetFCGrandCompany() 
+String GetFCGrandCompany()
 ```
 ```lua
 Int32 GetFCOnlineMembers()
@@ -236,13 +236,13 @@ Int32 GetFCOnlineMembers()
 Int32 GetFCTotalMembers()
 ```
 ```lua
-Void RequestAchievement Progress (UInt32 id) 
+Void RequestAchievementProgress(UInt32 id) 
 ```
 ```lua
 UInt32 GetRequestedAchievementProgress() 
 ```
 ```lua
-Boolean IsAchievementComplete (Int32 id) 
+Boolean IsAchievementComplete(Int32 id) 
 ```
 ```lua
 UInt32 GetCurrentBait()
@@ -269,19 +269,19 @@ Byte GetFlamesGCRank()
 Byte GetAddersGCRank()
 ```
 ```lua
-Void SetMaelstromGCRank (Byte rank)
+Void SetMaelstromGCRank(Byte rank)
 ```
 ```lua
-Void SetFlamesGCRank (Byte rank)
+Void SetFlamesGCRank(Byte rank)
 ```
 ```lua
-Void SetAddersGCRank (Byte rank)
+Void SetAddersGCRank(Byte rank)
 ```
 ```lua
-Boolean HasFlightUnlocked (UInt32 territory = 0)
+Boolean HasFlightUnlocked(UInt32 territory = 0)
 ```
 
-## CraftingCommands 
+## CraftingCommands  
 
 ```lua
 Boolean IsCrafting() 
@@ -293,7 +293,7 @@ Boolean IsNotCrafting()
 Boolean IsCollectable()
 ```
 ```lua
-String GetCondition (Boolean lower = True)
+String GetCondition(Boolean lower = True)
 ```
 ```lua
 Boolean HasCondition(String condition, Boolean lower = True)
@@ -341,7 +341,7 @@ Int32 GetStep()
 Int32 GetPercentHQ()
 ```
 ```lua
-Boolean Needs Repair (Single below = 0)
+Boolean NeedsRepair(Single below = 0)
 ```
 ```lua
 Boolean CanExtractMateria(Single within = 100)
@@ -350,16 +350,16 @@ Boolean CanExtractMateria(Single within = 100)
 Boolean HasStats(UInt32 craftsmanship, UInt32 control, UInt32 cp)
 ```
 ```lua
-UInt32 GetProgressIncrease (UInt32 actionID)
+UInt32 GetProgressIncrease(UInt32 actionID)
 ```
 ```lua
-UInt32 GetQualityIncrease (UInt32 actionID)
+UInt32 GetQualityIncrease(UInt32 actionID)
 ```
 
 ## EntityStateCommands
 
 ```lua
-Single GetDistanceToPoint (Single x, Single y, Single z) 
+Single GetDistanceToPoint(Single x, Single y, Single z) 
 ```
 ```lua
 String GetTargetName()
@@ -401,7 +401,7 @@ Nullable 1 GetTargetObjectKind()
 Nullable`1 GetTargetSubKind()
 ```
 ```lua
-Void TargetClosestEnemy (Single distance = 0)
+Void TargetClosestEnemy(Single distance = 0)
 ```
 ```lua
 Void ClearTarget()
@@ -410,7 +410,7 @@ Void ClearTarget()
 Single GetDistanceToTarget()
 ```
 ```lua
-Boolean TargetHasStatus (UInt32 statusID)
+Boolean TargetHasStatus(UInt32 statusID)
 ```
 ```lua
 UInt32 GetTargetFateID()
@@ -470,7 +470,7 @@ Void ClearFocusTarget()
 Single GetDistanceToFocusTarget()
 ```
 ```lua
-Boolean FocusTargetHasStatus (UInt32 statusID)
+Boolean FocusTargetHasStatus(UInt32 statusID)
 ```
 ```lua
 UInt32 GetFocusTargetFateID()
@@ -491,28 +491,28 @@ Single GetDistanceToObject(String name)
 Boolean IsObjectCasting(String name) 
 ```
 ```lua
-UInt32 GetObjectActionID (String name)
+UInt32 GetObjectActionID(String name)
 ```
 ```lua
 UInt32 GetObjectUsedActionID(String name) 
 ```
 ```lua
-Single GetObjectHP (String name)
+Single GetObjectHP(String name)
 ```
 ```lua
-Single GetObjectMaxHP (String name)
+Single GetObjectMaxHP(String name)
 ```
 ```lua
-Single GetObjectHPP (String name)
+Single GetObjectHPP(String name)
 ```
 ```lua
-Single GetObjectRotation (String name)
+Single GetObjectRotation(String name)
 ```
 ```lua
-Boolean ObjectHasStatus (String name, UInt32 statusID) 
+Boolean ObjectHasStatus(String name, UInt32 statusID) 
 ```
 ```lua
-UInt32 GetObjectFateID (String name) 
+UInt32 GetObjectFateID(String name) 
 ```
 ```lua
 Boolean DoesObjectExist(String name) 
@@ -521,10 +521,10 @@ Boolean DoesObjectExist(String name)
 Boolean IsObjectMounted(String name) 
 ```
 ```lua
-UInt32 GetObjectDataID (String name) 
+UInt32 GetObjectDataID(String name) 
 ```
 ```lua
-Boolean IsObjectInCombat (String name) 
+Boolean IsObjectInCombat(String name) 
 ```
 ```lua
 Byte GetObjectHuntRank(String name) 
@@ -533,16 +533,16 @@ Byte GetObjectHuntRank(String name)
 Single GetObjectHitboxRadius(String name) 
 ```
 ```lua
-String GetPartyMemberName (Int32 index) 
+String GetPartyMemberName(Int32 index) 
 ```
 ```lua
-Single GetPartyMember RawXPos(Int32 index) 
+Single GetPartyMemberRawXPos(Int32 index) 
 ```
 ```lua
-Single GetPartyMember RawYPos (Int32 index) 
+Single GetPartyMemberRawYPos(Int32 index) 
 ```
 ```lua
-Single GetPartyMember RawZPos (Int32 index) 
+Single GetPartyMemberRawZPos(Int32 index) 
 ```
 ```lua
 Single GetDistanceToPartyMember(Int32 index) 
@@ -554,31 +554,31 @@ Boolean IsPartyMemberCasting(Int32 index)
 UInt32 GetPartyMemberActionID(Int32 index)
 ```
 ```lua
-UInt32 GetPartyMember UsedActionID (Int32 index)
+UInt32 GetPartyMemberUsedActionID (Int32 index)
 ```
 ```lua
-Single GetPartyMember HP (Int32 index)
+Single GetPartyMemberHP(Int32 index)
 ```
 ```lua
-Single GetPartyMemberMaxHP (Int32 index)
+Single GetPartyMemberMaxHP(Int32 index)
 ```
 ```lua
-Single GetPartyMemberHPP (Int32 index)
+Single GetPartyMemberHPP(Int32 index)
 ```
 ```lua
-Single GetPartyMember Rotation (Int32 index)
+Single GetPartyMemberRotation (Int32 index)
 ```
 ```lua
-Boolean PartyMemberHasStatus (Int32 index, UInt32 statusID) 
+Boolean PartyMemberHasStatus(Int32 index, UInt32 statusID) 
 ```
 ```lua
-Boolean IsPartyMemberMounted (Int32 index)
+Boolean IsPartyMemberMounted(Int32 index)
 ```
 ```lua
-Boolean IsPartyMember InCombat (Int32 index) 
+Boolean IsPartyMemberInCombat(Int32 index) 
 ```
 ```lua
-Single GetBuddy TimeRemaining()
+Single GetBuddyTimeRemaining()
 ```
 
 ## IpcCommands
@@ -611,7 +611,7 @@ Void SetAutoHookAutoGigSize(Int32 size)
 Void SetAutoHookAutoGigSpeed(Int32 speed)
 ```
 ```lua
-Void SetAutoHookPreset (String preset)
+Void SetAutoHookPreset(String preset)
 ```
 ```lua
 Void UseAutoHookAnonymousPreset(String preset)
@@ -905,7 +905,7 @@ UInt32 GetCurrentOceanFishingScore()
 UInt32 GetCurrentOceanFishingTotalScore()
 ```
 ```lua
-Single GetAccursedHoardRawXx()
+Single GetAccursedHoardRawX()
 ```
 ```lua
 Single GetAccursedHoardRawY()
