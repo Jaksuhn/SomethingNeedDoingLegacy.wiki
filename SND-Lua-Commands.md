@@ -206,13 +206,13 @@ UInt32 GetMP()
 UInt32 GetMaxMP()
 ```
 ```lua
-Single GetPlayer RawXPos(String character = )
+Single GetPlayerRawXPos(String character = )
 ```
 ```lua
-Single GetPlayer RawYPos (String character = ) 
+Single GetPlayerRawYPos (String character = ) 
 ```
 ```lua
-Single GetPlayer RawZPos(String character = ) 
+Single GetPlayerRawZPos(String character = ) 
 ```
 ```lua
 Int32 GetLevel(Int32 expArrayIndex = -1) 
