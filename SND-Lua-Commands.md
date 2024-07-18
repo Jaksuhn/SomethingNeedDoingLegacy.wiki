@@ -5,6 +5,12 @@ Well... this is a general attempt to try and get it all in one place, that way m
 
 Right now, it's all under one section. But slowly we'll get it transferred over to it's own thing so if more detail is needed on them, it's accessable
 
+### PLEASE NOTE: This is mainly just updated by me as I have the free time, but it doesn't mean it's the most up to date. If you want to see all the current commands, please check out the lua tab in snd: 
+
+![image](https://github.com/user-attachments/assets/d99d41ea-db42-4cf4-884a-0c28b4ffba77)
+![image](https://github.com/user-attachments/assets/d9a78323-bc1c-4ecc-bf2f-6524f62742e6)
+
+
 ## Action Commands
 
 ```lua
