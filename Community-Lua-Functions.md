@@ -10,3 +10,18 @@ Hey! If you're reading this you're probably looking for a place that a lot of co
         LogInfo("WalkTo -> Completed")
     end
 ```
+```lua
+    function setSNDPropertyIfNotSet(propertyName)
+        if GetSNDProperty(propertyName) == false then
+            SetSNDProperty(propertyName, "true")
+            LogInfo("[SetSNDPropertys] " .. propertyName .. " set to True")
+        end
+    end
+
+    function unsetSNDPropertyIfSet(propertyName)
+        if GetSNDProperty(propertyName) then
+            SetSNDProperty(propertyName, "false")
+            LogInfo("[SetSNDPropertys] " .. propertyName .. " set to False")
+        end
+    end
+```
