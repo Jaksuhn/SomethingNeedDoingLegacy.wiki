@@ -1,0 +1,12 @@
+Hey! If you're reading this you're probably looking for a place that a lot of commonly used functions that we all ~~steal~~ borrow of each other. (All in good fun). Note you don't **HAVE** to use these, and if you have some way to improve them, please feel free to add to it!
+
+```lua
+    -- needs vnavmesh
+    function WalkTo(x, y, z)
+        PathfindAndMoveTo(x, y, z, false)
+        while (PathIsRunning() or PathfindInProgress()) do
+            yield("/wait 0.5")
+        end
+        LogInfo("WalkTo -> Completed")
+    end
+```
