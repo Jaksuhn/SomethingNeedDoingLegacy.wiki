@@ -11,6 +11,28 @@ Hey! If you're reading this you're probably looking for a place that a lot of co
     end
 ```
 ```lua
+--[[
+All the settings you can edit with SetSNDProperty()
+
+CraftLoopFromRecipeNote -- bool
+CraftLoopMaxWait -- int
+CraftLoopEcho -- bool
+MaxTimeoutRetries -- int
+NoisyErrors -- bool
+BeepFrequency -- int
+BeepDuration -- int
+BeepCount -- int
+UseSNDTargeting -- bool
+UseItemStructsVersion -- bool
+StopMacroIfActionTimeout -- bool
+StopMacroIfItemNotFound -- bool
+StopMacroIfCantUseItem -- bool
+StopMacroIfTargetNotFound -- bool
+StopMacroIfAddonNotFound -- bool
+StopMacroIfAddonNotVisible -- bool
+
+--]]
+
 --Example usage:
 setSNDPropertyIfNotSet("UseItemStructsVersion")
 setSNDPropertyIfNotSet("UseSNDTargeting")
