@@ -2,12 +2,32 @@ Hey! If you're reading this you're probably looking for a place that a lot of co
 
 ```lua
     -- needs vnavmesh
-    function WalkTo(x, y, z)
-        PathfindAndMoveTo(x, y, z, false)
-        while (PathIsRunning() or PathfindInProgress()) do
-            yield("/wait 0.5")
+    function WalkTo(valuex, valuey, valuez, stopdistance)
+        function MeshCheck()
+            function Truncate1Dp(num)
+                return truncate and ("%.1f"):format(num) or num
+            end
+            local was_ready = NavIsReady()
+            if not NavIsReady() then
+                while not NavIsReady() do
+                    LogInfo("[Debug]Building navmesh, currently at " .. Truncate1Dp(NavBuildProgress() * 100) .. "%")
+                    yield("/wait 1")
+                    local was_ready = NavIsReady()
+                    if was_ready then
+                        LogInfo("[Debug]Navmesh ready!")
+                    end
+                end
+            else
+                LogInfo("[Debug]Navmesh ready!")
+            end
         end
-        LogInfo("WalkTo -> Completed")
+        MeshCheck()
+        PathfindAndMoveTo(valuex, valuey, valuez, false)
+        while ((PathIsRunning() or PathfindInProgress()) and GetDistanceToPoint(valuex, valuey, valuez) > stopdistance) do
+            yield("/wait 0.3")
+        end
+        PathStop()
+        LogInfo("[WalkTo] Completed")
     end
 ```
 ```lua
