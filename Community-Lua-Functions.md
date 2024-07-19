@@ -12,11 +12,11 @@ Hey! If you're reading this you're probably looking for a place that a lot of co
 ```
 ```lua
 Example usage:
---setSNDPropertyIfNotSet("UseItemStructsVersion")
---setSNDPropertyIfNotSet("UseSNDTargeting")
---unsetSNDPropertyIfSet("StopMacroIfTargetNotFound")
---unsetSNDPropertyIfSet("StopMacroIfCantUseItem")
---unsetSNDPropertyIfSet("StopMacroIfItemNotFound")
+setSNDPropertyIfNotSet("UseItemStructsVersion")
+setSNDPropertyIfNotSet("UseSNDTargeting")
+unsetSNDPropertyIfSet("StopMacroIfTargetNotFound")
+unsetSNDPropertyIfSet("StopMacroIfCantUseItem")
+unsetSNDPropertyIfSet("StopMacroIfItemNotFound")
 
     function setSNDPropertyIfNotSet(propertyName)
         if GetSNDProperty(propertyName) == false then
