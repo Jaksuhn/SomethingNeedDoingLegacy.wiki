@@ -75,3 +75,11 @@ unsetSNDPropertyIfSet("StopMacroIfAddonNotFound")
         end
     end
 ```
+```lua
+    -- This function will wait until player is ready can be used in map changes, menu exit waits ex.
+    function PlayerTest()
+        repeat
+            yield("/wait 0.5")
+        until IsPlayerAvailable()
+    end
+```
