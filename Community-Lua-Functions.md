@@ -1,5 +1,7 @@
 Hey! If you're reading this you're probably looking for a place that a lot of commonly used functions that we all ~~steal~~ borrow of each other. (All in good fun). Note you don't **HAVE** to use these, and if you have some way to improve them, please feel free to add to it!
 
+### Functions
+
 <details>
   <summary>MoveTo</summary>
   <p>This function makes the player fly or walk to a specified location, ensuring the navmesh is ready before proceeding. takes an X, Y, Z, Stop Distance, and Boolean (True/False)</p>
@@ -124,11 +126,11 @@ setSNDProperty("StopMacroIfAddonNotFound", false)
 </details>
 
 <details>
-  <summary>NomNomDelish</summary>
+  <summary>EatFood</summary>
   <p>Eats Food if you don't have any</p>
 
   ```lua
-function NomNomDelish(FoodKind, StopIfNoFood)
+function EatFood(FoodKind, StopIfNoFood)
     -- Check if the food effect is not active and if using food is enabled
     if not HasStatusId(48) and UseFood then
         while not HasStatusId(48) and UseFood do
@@ -159,7 +161,7 @@ end
 <p>Example usage</p>
 
   ```lua
-NomNomDelish("Vegetable Soup <HQ>", false) --make sure to have the name of the food IN the "" and <HQ> for HQ food,  if set to True will stop script when food runs out.
+EatFood("Vegetable Soup <HQ>", false) --make sure to have the name of the food IN the "" and <HQ> for HQ food,  if set to True will stop script when food runs out.
 ```
 
 </details>
