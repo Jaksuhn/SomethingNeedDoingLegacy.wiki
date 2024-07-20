@@ -127,7 +127,7 @@ UseFood = true -- true | false (default is true)
 StopTheScripIfThereIsNoFood = false -- true | false (default is false)
 FoodKind = "Vegetable Soup <HQ>" -- "Vegetable Soup <HQ>" (make sure to have the name of the food IN the "")
 
-function NomNomDelish()
+function NomNomDelish(FoodKind, StopIfNoFood)
     -- Check if the food effect is not active and if using food is enabled
     if not HasStatusId(48) and UseFood then
         while not HasStatusId(48) and UseFood do
@@ -140,8 +140,8 @@ function NomNomDelish()
                 LogInfo("[FoodCheck] No food remaining, setting UseFood to false")
                 
                 -- Stop the script if the flag is set
-                if StopTheScripIfThereIsNoFood then
-                    LogInfo("[FoodCheck] StopTheScripIfThereIsNoFood is true, stopping the script")
+                if StopIfNoFood then
+                    LogInfo("[FoodCheck] StopIfNoFood is true, stopping the script")
                     yield("/snd stop")
                 end
                 
