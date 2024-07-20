@@ -216,12 +216,12 @@ X, Y, Z = RandomSpot(1) -- Calls a random X, Y, Z Value from the coordinates in 
 </details>
 
 <details>
-  <summary>NpcRepairMenu</summary>
+  <summary>NpcRepair</summary>
   <p>Selects the Named NPC to repair.</p>
 
   ```lua
   
-  function NpcRepairMenu(Name)
+  function NpcRepair(Name)
       while true do
           if not NeedsRepair(RepairAmount) then
               break
@@ -250,9 +250,87 @@ X, Y, Z = RandomSpot(1) -- Calls a random X, Y, Z Value from the coordinates in 
 <p>Example usage</p>
 
 ```lua
-NpcRepairMenu("Mender")
+NpcRepair("Mender")
+```
+</details>
+
+<details>
+  <summary>SelfRepair</summary>
+  <p>Self repairs gear.</p>
+
+  ```lua
+  
+function SelfRepair(RepairAmount, StopIfNoDarkMatter)
+    if NeedsRepair(RepairAmount)then
+        while not IsAddonVisible("Repair") do
+            yield("/generalaction repair")
+            yield("/wait 0.5")
+        end
+        yield("/callback Repair true 0")
+        yield("/wait 0.1")
+        if GetNodeText("_TextError", 1) == "You do not have the dark matter required to repair that item." and
+            IsAddonVisible("_TextError") then
+                        LogInfo("[Repair] Set to False not enough dark matter")
+            if StopIfNoDarkMatter then
+                yield("/snd stop")
+            end
+        end
+        if IsAddonVisible("SelectYesno") then
+            yield("/callback SelectYesno true 0")
+        end
+        while GetCharacterCondition(39) do
+            yield("/wait 1")
+        end
+        yield("/wait 1")
+        if IsAddonVisible("Repair") then
+            yield("/callback Repair true -1")
+        end
+    end
+	
+    PlayerTest()
+    LogInfo("[Repair] Completed")
+	
+end
 ```
 
+<p>Example usage</p>
+
+```lua
+SelfRepair(50, false) --does a Self Repair when gear score is below 50 but does not stop the script if you have no dark matter. (set to true to stop script if you have no dark matter.)
+```
+</details>
+
+<details>
+  <summary>TeleportTo</summary>
+  <p>Checks if you are all ready in the area before teleporting to location.  Requires the Teleporter Plugin.</p>
+
+  ```lua
+  
+function TeleportTo(town, targetZoneID)
+    local currentZone = GetZoneID()
+    
+    if currentZone ~= targetZoneID then
+        -- Teleport to the specified location
+        local teleportCommand = "/tp " .. town
+        yield(teleportCommand)
+        yield("/wait 10")  -- Wait for the teleport to complete
+        
+        -- Check if the teleport was successful
+        currentZone = GetZoneID()
+        if currentZone == targetZoneID then
+            yield("/echo Teleport successful. Now at Zone ID " .. targetZoneID .. ".")
+        else
+            yield("/echo Teleport failed. Still at Zone ID " .. currentZone .. ".")
+        end
+    end
+end
+```
+
+<p>Example usage</p>
+
+```lua
+TeleportTo("Solution Nine", 1186)
+```
 </details>
 
 ### Useful Code
