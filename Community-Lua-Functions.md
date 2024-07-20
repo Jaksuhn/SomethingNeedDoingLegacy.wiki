@@ -118,3 +118,40 @@ setSNDProperty("StopMacroIfAddonNotFound", false)
 ```
 </details>
 
+<details>
+  <summary>NomNomDelish</summary>
+  <p>Eats Food if you don't have any</p>
+
+  ```lua
+UseFood = true -- true | false (default is true)
+StopTheScripIfThereIsNoFood = false -- true | false (default is false)
+FoodKind = "Vegetable Soup <HQ>" -- "Vegetable Soup <HQ>" (make sure to have the name of the food IN the "")
+
+function NomNomDelish()
+    -- Check if the food effect is not active and if using food is enabled
+    if not HasStatusId(48) and UseFood then
+        while not HasStatusId(48) and UseFood do
+            yield("/item " .. FoodKind)
+            yield("/wait 2")
+            
+            -- Check if there was an error indicating no food remaining
+            if GetNodeText("_TextError", 1) == "You do not have that item." and IsAddonVisible("_TextError") then
+                UseFood = false
+                LogInfo("[FoodCheck] No food remaining, setting UseFood to false")
+                
+                -- Stop the script if the flag is set
+                if StopTheScripIfThereIsNoFood then
+                    LogInfo("[FoodCheck] StopTheScripIfThereIsNoFood is true, stopping the script")
+                    yield("/snd stop")
+                end
+                
+                break
+            end
+        end
+        LogInfo("[FoodCheck] Completed")
+    else
+        LogInfo("[FoodCheck] Already has food status or UseFood is false")
+    end
+end
+```
+</details>
