@@ -53,7 +53,7 @@ Hey! If you're reading this you're probably looking for a place that a lot of co
         LogInfo("[MoveTo] Completed")
     end
 ```
-<p>example</p>
+<p>Example usage</p>
 
 ```lua
 MoveTo(-242.07663, -43.815063, 665.1687, 1, true) --Flies to Coordinates
@@ -168,7 +168,7 @@ EatFood("Vegetable Soup <HQ>", false) --make sure to have the name of the food I
 
 <details>
   <summary>RandomSpot</summary>
-  <p>Returns a Random X Y Z coordinate from a Variable List.</p>
+  <p>Returns a Random X Y Z coordinate from a Variable List. Variable Lists should include 4 pieces of information in them. X value, Y value, Z value, Spot value.  The Spot value allows you to use the same List Variable for multiple slots.  Included in the code below are three coordinates sets for 3 different spots. When Calling the Function it looks for the value for the spot to pick from.</p>
 
   ```lua
   
@@ -209,10 +209,10 @@ function RandomSpot(Value)
     end
 end
 ```
-<p>Examples</P>
+<p>Example usage</p>
 
 ```lua
-X, Y, Z = RandomSpot(1)
+X, Y, Z = RandomSpot(1) -- Calls a random X, Y, Z Value from the coordinates in the above code from the (2nd spots which is marked with a 1)
 ```
 
 </details>
@@ -249,7 +249,7 @@ X, Y, Z = RandomSpot(1)
       LogInfo("[RepairNpc]Got Repaired by " .. Name .. " .")
   end
 ```
-<p>Examples</p>
+<p>Example usage</p>
 
 ```lua
 NpcRepairMenu("Mender")
