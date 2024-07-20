@@ -373,6 +373,148 @@ end
 MateriaExtract()
 ```
 </details>
+<details>
+  <summary>Collectable Appraiser & Scrip Exchange</summary>
+  <p>Turns in given collectible and Exchanges scrips for set items</p>
+
+  ```lua
+  function CollectableAppraiser()
+    while not IsAddonVisible("CollectablesShop") and not IsAddonReady("CollectablesShop") do
+        if GetTargetName() ~= "Collectable Appraiser" then
+            yield("/target Collectable Appraiser")
+        elseif not IsAddonVisible("SelectIconString") then
+            yield("/interact")
+        else
+            yield("/callback SelectIconString true 0")
+        end
+        yield("/wait " .. interval_rate)
+    end
+
+    if GetItemCount(collectible_item_id) > 0 then
+        yield("/callback CollectablesShop true 14 " .. job_for_turnin)
+        yield("/wait " .. interval_rate)
+        yield("/callback CollectablesShop true 12 " .. collectible_to_turnin_row)
+        yield("/wait " .. interval_rate)
+        scrips_owned = tonumber(GetNodeText("CollectablesShop", turnins_scrip_type, 1):gsub(",", ""):match("^([%d,]+)/"))
+
+        while (scrips_owned <= scrip_overcap_limit) and (not IsAddonVisible("SelectYesno")) and (GetItemCount(collectible_item_id) > 0) do
+            yield("/callback CollectablesShop true 15 0")
+            yield("/wait " .. interval_rate*2)
+            scrips_owned = tonumber(GetNodeText("CollectablesShop", turnins_scrip_type, 1):gsub(",", ""):match(
+                "^([%d,]+)/"))
+        end
+        yield("/wait " .. interval_rate)
+    end
+    if IsAddonVisible("SelectYesno") then
+        yield("/callback SelectYesno true 1")
+    end
+    yield("/wait " .. interval_rate)
+    yield("/callback CollectablesShop true -1")
+
+    if GetTargetName() ~= "" then
+        ClearTarget()
+        yield("/wait " .. interval_rate)
+    end
+end
+
+function ScripExchange()
+    --EXCHANGE OPEN--
+    while not IsAddonVisible("InclusionShop") and not IsAddonReady("InclusionShop") do
+        if GetTargetName() ~= "Scrip Exchange" then
+            yield("/target Scrip Exchange")
+        elseif not IsAddonVisible("SelectIconString") then
+            yield("/interact")
+        else
+            yield("/callback SelectIconString true 0")
+        end
+        yield("/wait " .. interval_rate)
+    end
+
+    --EXCHANGE CATEGORY--
+    yield("/wait " .. interval_rate * 5)
+    yield("/callback InclusionShop true 12 " .. scrip_exchange_category)
+    yield("/wait " .. interval_rate)
+    yield("/callback InclusionShop true 13 " .. scrip_exchange_subcategory)
+    yield("/wait " .. interval_rate)
+
+    --EXCHANGE PURCHASE--
+    scrips_owned_str = GetNodeText("InclusionShop", 21):gsub(",", "")
+    scrips_owned = tonumber(scrips_owned_str)
+    if scrips_owned >= min_scrip_for_exchange then
+        scrip_shop_item_row = scrip_exchange_item_to_buy_row + 21
+        scrip_item_number_to_buy = scrips_owned // collectible_scrip_price
+        yield("/callback InclusionShop true 14 " .. scrip_exchange_item_to_buy_row .. " " .. scrip_item_number_to_buy)
+        yield("/wait " .. interval_rate * 5)
+        if IsAddonVisible("ShopExchangeItemDialog") then
+            yield("/callback ShopExchangeItemDialog true 0")
+            yield("/wait " .. interval_rate)
+        end
+    end
+    --EXCHANGE CLOSE--
+    yield("/wait " .. interval_rate)
+    yield("/callback InclusionShop true -1")
+
+    if GetTargetName() ~= "" then
+        ClearTarget()
+        yield("/wait " .. interval_rate)
+    end
+end
+
+function CollectableAppraiserScripExchange()
+    if IsPlayerAvailable() and do_scrips then
+        while GetItemCount(collectible_item_id) >= min_items_before_turnins do
+            CollectableAppraiser()
+            yield("/wait " .. interval_rate*5)
+            ScripExchange()
+            yield("/wait " .. interval_rate*5)
+        end
+    end
+end 
+```
+<p>Example usage</p>
+
+```lua
+timeout_threshold = 10
+interval_rate = 0.1
+do_scrips = true
+
+min_items_before_turnins = 1
+collectible_item_id = 44232
+scrip_overcap_limit = 3900 
+--max scripts till you want to turn in before stopping
+--COLLECTABLE APPRAISER------------------------------------
+turnins_scrip_type = 39
+-- 39 Orange scrips
+-- 38 Purple scrips
+scrip_item_to_buy = 0
+--0: "Craftsman's Competence Materia XII"
+--1: "Craftsman's Cunning Materia XII"
+--2: "Craftsman's Command Materia XII"
+job_for_turnin = 7 -- 6: ALC
+-- 7: CUL
+-- 8: MIN
+-- 9: BTN
+-- 10: FSH
+collectible_to_turnin_row = 0 --item row on colletible list and so on (Ex for CUL its tacos)
+--SCRIP EXCHANGE-------------------------------------------
+min_scrip_for_exchange = 500
+collectible_scrip_price = 500
+scrip_exchange_category = 2
+--0 is Gear,
+-- 1 is Master Recepies/Materials/Misc
+-- 2 is Materia
+scrip_exchange_subcategory = 2
+--1 PURPLE scrips
+--2 ORANGE scrips
+scrip_exchange_item_to_buy_row = 2
+--0: "Craftsman's Competence Materia XII"
+--1: "Craftsman's Cunning Materia XII"
+--2: "Craftsman's Command Materia XII"
+
+CollectableAppraiserScripExchange()
+```
+</details>
+
 
 ### Useful Code
 
@@ -380,7 +522,7 @@ MateriaExtract()
   <summary>Get Target name</summary>
   <p>Gets Target's name and returns it to chat.</p>
 
-  ```lua
+```lua
 yield("Target Name: "..tostring(GetTargetName()))
 ```
 </details>
