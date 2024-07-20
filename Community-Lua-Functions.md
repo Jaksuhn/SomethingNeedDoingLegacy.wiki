@@ -5,8 +5,8 @@ Hey! If you're reading this you're probably looking for a place that a lot of co
   <p>This function makes the player walk to a specified location, ensuring the navmesh is ready before proceeding.</p>
 
   ```lua
-    -- needs vnavmesh
-    function WalkTo(valuex, valuey, valuez, stopdistance)
+-- needs vnavmesh
+    function WalkTo(valuex, valuey, valuez, stopdistance, FlyOrWalk)
         function MeshCheck()
             function Truncate1Dp(num)
                 return truncate and ("%.1f"):format(num) or num
@@ -26,7 +26,19 @@ Hey! If you're reading this you're probably looking for a place that a lot of co
             end
         end
         MeshCheck()
-        PathfindAndMoveTo(valuex, valuey, valuez, false)
+        if FlyOrWalk then
+            while GetCharacterCondition(4, false) do
+                yield("/wait 0.1")
+                if GetCharacterCondition(27) then
+                    yield("/wait 2")
+                else
+                    yield('/gaction "mount roulette"')
+                end
+            end
+            PathfindAndMoveTo(valuex, valuey, valuez, true) --flying
+        else
+            PathfindAndMoveTo(valuex, valuey, valuez, false) -- walking
+        end
         while ((PathIsRunning() or PathfindInProgress()) and GetDistanceToPoint(valuex, valuey, valuez) > stopdistance) do
             yield("/wait 0.3")
         end
