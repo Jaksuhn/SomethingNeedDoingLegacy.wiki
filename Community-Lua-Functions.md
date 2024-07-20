@@ -163,3 +163,51 @@ NomNomDelish("Vegetable Soup <HQ>", false) --make sure to have the name of the f
 ```
 
 </details>
+
+### Useful Code
+
+<details>
+  <summary>Get Target name</summary>
+  <p>Gets Targets name and returns it to chat</p>
+
+  ```lua
+yield("Target Name: "..tostring(GetTargetName()))
+```
+</details>
+
+<details>
+  <summary>Current Zone ID</summary>
+  <p>Gets the Current Zone ID and returns it to chat.</p>
+
+  ```lua
+yield("InZone: " .. tostring(GetZoneID()))
+```
+</details>
+
+<details>
+  <summary>Target Position</summary>
+  <p>Gets the Current Targets X Y Z and returns it to chat.</p>
+
+  ```lua
+yield("/e ------------------------------------------------------")
+x = ("%.1f"):format(GetTargetRawXPos())
+y = ("%.1f"):format(GetTargetRawYPos())
+z = ("%.1f"):format(GetTargetRawZPos())
+yield("/e Target Position: {"..x..","..y..","..z.."}")
+yield("/e ------------------------------------------------------")
+```
+</details>
+
+<details>
+  <summary>Players Position</summary>
+  <p>Gets the Players X Y Z and returns it to chat.</p>
+
+  ```lua
+yield("/e ------------------------------------------------------")
+x = ("%.1f"):format(GetPlayerRawXPos())
+y = ("%.1f"):format(GetPlayerRawYPos())
+z = ("%.1f"):format(GetPlayerRawZPos())
+yield("/e Current Position: {"..x..","..y..","..z.."}")
+yield("/e ------------------------------------------------------")
+```
+</details>
