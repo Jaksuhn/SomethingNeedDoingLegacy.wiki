@@ -1,12 +1,12 @@
 Hey! If you're reading this you're probably looking for a place that a lot of commonly used functions that we all ~~steal~~ borrow of each other. (All in good fun). Note you don't **HAVE** to use these, and if you have some way to improve them, please feel free to add to it!
 
 <details>
-  <summary>FlyOrWalkTo</summary>
+  <summary>MoveTo</summary>
   <p>This function makes the player fly or walk to a specified location, ensuring the navmesh is ready before proceeding. takes an X, Y, Z, Stop Distance, and Boolean (True/False)</p>
 
   ```lua
 -- needs vnavmesh
-    function FlyOrWalkTo(valuex, valuey, valuez, stopdistance, FlyOrWalk)
+    function MoveTo(valuex, valuey, valuez, stopdistance, FlyOrWalk)
         function MeshCheck()
             function Truncate1Dp(num)
                 return truncate and ("%.1f"):format(num) or num
@@ -123,10 +123,6 @@ setSNDProperty("StopMacroIfAddonNotFound", false)
   <p>Eats Food if you don't have any</p>
 
   ```lua
-UseFood = true -- true | false (default is true)
-StopTheScripIfThereIsNoFood = false -- true | false (default is false)
-FoodKind = "Vegetable Soup <HQ>" -- "Vegetable Soup <HQ>" (make sure to have the name of the food IN the "")
-
 function NomNomDelish(FoodKind, StopIfNoFood)
     -- Check if the food effect is not active and if using food is enabled
     if not HasStatusId(48) and UseFood then
@@ -154,4 +150,10 @@ function NomNomDelish(FoodKind, StopIfNoFood)
     end
 end
 ```
+
+<p>Example usage</p>
+
+  ```lua
+NomNomDelish("Vegetable Soup <HQ>, false) --make sure to have the name of the food IN the "" and <HQ> for HQ food,  if set to True will stop script when food runs out.
+
 </details>
