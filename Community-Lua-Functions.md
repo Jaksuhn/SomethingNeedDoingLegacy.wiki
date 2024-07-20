@@ -159,7 +159,7 @@ end
 <p>Example usage</p>
 
   ```lua
-NomNomDelish("Vegetable Soup <HQ>, false) --make sure to have the name of the food IN the "" and <HQ> for HQ food,  if set to True will stop script when food runs out.
+NomNomDelish("Vegetable Soup <HQ>", false) --make sure to have the name of the food IN the "" and <HQ> for HQ food,  if set to True will stop script when food runs out.
 ```
 
 </details>
