@@ -49,8 +49,8 @@ Hey! If you're reading this you're probably looking for a place that a lot of co
 <p>example</p>
 
 ```lua
-FlyOrWalkTo(-242.07663, -43.815063, 665.1687, 1, true) --Flies to Coordinates
-FlyOrWalkTo(-162.892, 0.922, -30.488, 3, false) --Walks to coordinates
+MoveTo(-242.07663, -43.815063, 665.1687, 1, true) --Flies to Coordinates
+MoveTo(-162.892, 0.922, -30.488, 3, false) --Walks to coordinates
 ```
 
 </details>
