@@ -35,7 +35,12 @@ Hey! If you're reading this you're probably looking for a place that a lot of co
                     yield('/gaction "mount roulette"')
                 end
             end
-            PathfindAndMoveTo(valuex, valuey, valuez, true) --flying
+            if HasFlightUnlocked(GetZoneID()) then
+                PathfindAndMoveTo(valuex, valuey, valuez, true) -- flying
+            else
+                LogInfo("[MoveTo] Can't fly trying to walk.")
+                PathfindAndMoveTo(valuex, valuey, valuez, false) -- walking
+            end
         else
             PathfindAndMoveTo(valuex, valuey, valuez, false) -- walking
         end
@@ -43,7 +48,7 @@ Hey! If you're reading this you're probably looking for a place that a lot of co
             yield("/wait 0.3")
         end
         PathStop()
-        LogInfo("[WalkTo] Completed")
+        LogInfo("[MoveTo] Completed")
     end
 ```
 <p>example</p>
