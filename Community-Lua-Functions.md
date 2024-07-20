@@ -53,7 +53,7 @@ Hey! If you're reading this you're probably looking for a place that a lot of co
         LogInfo("[MoveTo] Completed")
     end
 ```
-<p>Example usage</p>
+<p>Example usage:</p>
 
 ```lua
 MoveTo(-242.07663, -43.815063, 665.1687, 1, true) --Flies to Coordinates
@@ -64,7 +64,7 @@ MoveTo(-162.892, 0.922, -30.488, 3, false) --Walks to coordinates
 
 <details>
   <summary>setSNDProperty</summary>
-  <p>Use these Functions to Set or Unset SND Properties</p>
+  <p>Use these Functions to Set or Unset SND Properties.</p>
 
   ```lua
   --[[
@@ -99,7 +99,7 @@ function setSNDProperty(propertyName, value)
 end
 ```
 
-<p>Example usage</p>
+<p>Example usage:</p>
 
   ```lua
 setSNDProperty("UseItemStructsVersion", true)
@@ -113,7 +113,7 @@ setSNDProperty("StopMacroIfAddonNotFound", false)
 
 <details>
   <summary>PlayerTest</summary>
-  <p>Waits Until Player is Ready</p>
+  <p>Waits Until Player is Ready.</p>
 
   ```lua
     -- This function will wait until player is ready can be used in map changes, menu exit waits ex.
@@ -123,11 +123,18 @@ setSNDProperty("StopMacroIfAddonNotFound", false)
         until IsPlayerAvailable()
     end
 ```
+
+<p>Example usage:</p>
+
+```lua
+PlayerTest()
+```
+
 </details>
 
 <details>
   <summary>EatFood</summary>
-  <p>Eats Food if you don't have any</p>
+  <p>Eats Food if you don't have any.</p>
 
   ```lua
 function EatFood(FoodKind, StopIfNoFood)
@@ -158,7 +165,7 @@ function EatFood(FoodKind, StopIfNoFood)
 end
 ```
 
-<p>Example usage</p>
+<p>Example usage:</p>
 
   ```lua
 EatFood("Vegetable Soup <HQ>", false) --make sure to have the name of the food IN the "" and <HQ> for HQ food,  if set to True will stop script when food runs out.
@@ -207,7 +214,7 @@ function RandomSpot(Value)
     end
 end
 ```
-<p>Example usage</p>
+<p>Example usage:</p>
 
 ```lua
 X, Y, Z = RandomSpot(1) -- Calls a random X, Y, Z Value from the coordinates in the above code from the (2nd spots which is marked with a 1)
@@ -247,7 +254,7 @@ X, Y, Z = RandomSpot(1) -- Calls a random X, Y, Z Value from the coordinates in 
       LogInfo("[RepairNpc]Got Repaired by " .. Name .. " .")
   end
 ```
-<p>Example usage</p>
+<p>Example usage:</p>
 
 ```lua
 NpcRepair("Mender")
@@ -286,14 +293,12 @@ function SelfRepair(RepairAmount, StopIfNoDarkMatter)
             yield("/callback Repair true -1")
         end
     end
-	
-    PlayerTest()
     LogInfo("[Repair] Completed")
 	
 end
 ```
 
-<p>Example usage</p>
+<p>Example usage:</p>
 
 ```lua
 SelfRepair(50, false) --does a Self Repair when gear score is below 50 but does not stop the script if you have no dark matter. (set to true to stop script if you have no dark matter.)
@@ -326,10 +331,46 @@ function TeleportTo(town, targetZoneID)
 end
 ```
 
-<p>Example usage</p>
+<p>Example usage:</p>
 
 ```lua
 TeleportTo("Solution Nine", 1186)
+```
+</details>
+
+<details>
+  <summary>MateriaExtract</summary>
+  <p>Extracts Materia from current Gear at 100% soulbond.</p>
+
+  ```lua
+  
+function MateriaExtract()
+    if CanExtractMateria(100) then
+        yield("/generalaction \"Materia Extraction\"")
+        yield("/waitaddon Materialize")
+
+        while CanExtractMateria(100) == true do
+            yield("/callback Materialize true 2 0")
+            yield("/wait 0.5")
+if IsAddonVisible("MaterializeDialog") then
+yield("/callback MaterializeDialog true 0")
+end
+            while GetCharacterCondition(39) do
+                yield("/wait 3")
+            end
+            yield("/wait 2")
+        end
+
+        yield("/wait 1")
+        yield("/callback Materialize true -1")
+    end
+end
+```
+
+<p>Example usage</p>
+
+```lua
+MateriaExtract()
 ```
 </details>
 
@@ -337,7 +378,7 @@ TeleportTo("Solution Nine", 1186)
 
 <details>
   <summary>Get Target name</summary>
-  <p>Gets Targets name and returns it to chat</p>
+  <p>Gets Target's name and returns it to chat.</p>
 
   ```lua
 yield("Target Name: "..tostring(GetTargetName()))
