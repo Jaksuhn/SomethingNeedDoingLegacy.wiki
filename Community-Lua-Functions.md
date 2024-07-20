@@ -1,6 +1,10 @@
 Hey! If you're reading this you're probably looking for a place that a lot of commonly used functions that we all ~~steal~~ borrow of each other. (All in good fun). Note you don't **HAVE** to use these, and if you have some way to improve them, please feel free to add to it!
 
-```lua
+<details>
+  <summary>WalkTo</summary>
+  <p>This function makes the player walk to a specified location, ensuring the navmesh is ready before proceeding.</p>
+
+  ```lua
     -- needs vnavmesh
     function WalkTo(valuex, valuey, valuez, stopdistance)
         function MeshCheck()
@@ -30,8 +34,14 @@ Hey! If you're reading this you're probably looking for a place that a lot of co
         LogInfo("[WalkTo] Completed")
     end
 ```
-```lua
---[[
+</details>
+
+<details>
+  <summary>setSNDProperty</summary>
+  <p>Use these Functions to Set or Unset SND Properties</p>
+
+  ```lua
+  --[[
 All the settings you can edit with SetSNDProperty()
 
 CraftLoopFromRecipeNote -- bool
@@ -53,29 +63,33 @@ StopMacroIfAddonNotVisible -- bool
 
 --]]
 
---Example usage:
-setSNDPropertyIfNotSet("UseItemStructsVersion")
-setSNDPropertyIfNotSet("UseSNDTargeting")
-unsetSNDPropertyIfSet("StopMacroIfTargetNotFound")
-unsetSNDPropertyIfSet("StopMacroIfCantUseItem")
-unsetSNDPropertyIfSet("StopMacroIfItemNotFound")
-unsetSNDPropertyIfSet("StopMacroIfAddonNotFound")
-
-    function setSNDPropertyIfNotSet(propertyName)
-        if GetSNDProperty(propertyName) == false then
-            SetSNDProperty(propertyName, "true")
-            LogInfo("[SetSNDPropertys] " .. propertyName .. " set to True")
-        end
+-- Function to set or unset the property
+function setSNDProperty(propertyName, value)
+    local currentValue = GetSNDProperty(propertyName)
+    if currentValue ~= value then
+        SetSNDProperty(propertyName, tostring(value))
+        LogInfo("[SetSNDProperty] " .. propertyName .. " set to " .. tostring(value))
     end
-
-    function unsetSNDPropertyIfSet(propertyName)
-        if GetSNDProperty(propertyName) then
-            SetSNDProperty(propertyName, "false")
-            LogInfo("[SetSNDPropertys] " .. propertyName .. " set to False")
-        end
-    end
+end
 ```
-```lua
+
+<p>Example usage</p>
+
+  ```lua
+setSNDProperty("UseItemStructsVersion", true)
+setSNDProperty("UseSNDTargeting", true)
+setSNDProperty("StopMacroIfTargetNotFound", false)
+setSNDProperty("StopMacroIfCantUseItem", false)
+setSNDProperty("StopMacroIfItemNotFound", false)
+setSNDProperty("StopMacroIfAddonNotFound", false)
+```
+</details>
+
+<details>
+  <summary>PlayerTest</summary>
+  <p>Waits Until Player is Ready</p>
+
+  ```lua
     -- This function will wait until player is ready can be used in map changes, menu exit waits ex.
     function PlayerTest()
         repeat
@@ -83,3 +97,5 @@ unsetSNDPropertyIfSet("StopMacroIfAddonNotFound")
         until IsPlayerAvailable()
     end
 ```
+</details>
+
