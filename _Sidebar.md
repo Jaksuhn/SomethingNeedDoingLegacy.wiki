@@ -2,6 +2,8 @@
 
 ### [Home](https://github.com/Jaksuhn/SomethingNeedDoing/wiki)
 
+### [Community Lua Functions](https://github.com/Jaksuhn/SomethingNeedDoing/wiki/Community-Lua-Functions)
+
 ### [Community Scripts](https://github.com/Jaksuhn/SomethingNeedDoing/wiki/Community-Scripts)
 * [Allagan Tools](https://github.com/Jaksuhn/SomethingNeedDoing/wiki/Community-Scripts#dungeons)
 * [Autoretainer Companions](https://github.com/Jaksuhn/SomethingNeedDoing/wiki#autoretainer-companions)
