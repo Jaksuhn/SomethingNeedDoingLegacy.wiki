@@ -166,6 +166,97 @@ EatFood("Vegetable Soup <HQ>", false) --make sure to have the name of the food I
 
 </details>
 
+<details>
+  <summary>RandomSpot</summary>
+  <p>Returns a Random X Y Z coordinate from a Variable List.</p>
+
+  ```lua
+  
+FishingSpot =
+{
+{520.7,193.7,-518.1,0}, -- First spot
+{521.4,193.3,-522.2,0},
+{526.3,192.6,-527.2,0},
+
+{544.6,192.4,-507.8, 1}, -- Second spot
+{536.9,192.2,-503.2, 1},
+{570.3,189.4,-502.7, 1},
+
+{422.9,-191.2,-300.2, 500}, --bailout
+{422.9,-191.2,-300.2, 500},
+{422.9,-191.2,-300.2, 500}
+}
+
+function RandomSpot(Value)
+    local availableSpots = {} -- Table to store available spot indices
+
+    for i, spot in ipairs(FishingSpot) do
+        if spot[4] == Value then
+            table.insert(availableSpots, i)
+        end
+    end
+    if #availableSpots > 0 then
+        local randomIndex = math.random(1, #availableSpots)
+        local spotIndex = availableSpots[randomIndex]
+
+        local spot = FishingSpot[spotIndex]
+        local x, y, z = spot[1], spot[2], spot[3]
+        return x, y, z
+
+    else
+        LogInfo("[Debug]No available spots")
+        return nil, nil, nil
+    end
+end
+```
+<p>Examples</P>
+
+```lua
+X, Y, Z = RandomSpot(1)
+```
+
+</details>
+
+<details>
+  <summary>NpcRepairMenu</summary>
+  <p>Selects the Named NPC to repair.</p>
+
+  ```lua
+  
+  function NpcRepairMenu(Name)
+      while true do
+          if not NeedsRepair(RepairAmount) then
+              break
+          elseif GetTargetName() ~= Name then
+              yield("/target " .. Name)
+              yield("/wait 0.1")
+          elseif IsAddonVisible("SelectIconString") then
+              yield("/callback SelectIconString true 1")
+          elseif IsAddonVisible("SelectYesno") then
+              yield("/callback SelectYesno true 0")
+              yield("/wait 0.1")
+          elseif IsAddonVisible("Repair") then
+              yield("/callback Repair true 0")
+          else
+              yield("/interact")
+          end
+          yield("/wait 0.3")
+      end
+      while IsAddonVisible("Repair") do
+          yield("/callback Repair true -1")
+          yield("/wait 0.1")
+      end
+      LogInfo("[RepairNpc]Got Repaired by " .. Name .. " .")
+  end
+```
+<p>Examples</p>
+
+```lua
+NpcRepairMenu("Mender")
+```
+
+</details>
+
 ### Useful Code
 
 <details>
