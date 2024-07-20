@@ -1,12 +1,12 @@
 Hey! If you're reading this you're probably looking for a place that a lot of commonly used functions that we all ~~steal~~ borrow of each other. (All in good fun). Note you don't **HAVE** to use these, and if you have some way to improve them, please feel free to add to it!
 
 <details>
-  <summary>WalkTo</summary>
-  <p>This function makes the player walk to a specified location, ensuring the navmesh is ready before proceeding.</p>
+  <summary>FlyOrWalkTo</summary>
+  <p>This function makes the player fly or walk to a specified location, ensuring the navmesh is ready before proceeding. takes an X, Y, Z, Stop Distance, and Boolean (True/False)</p>
 
   ```lua
 -- needs vnavmesh
-    function WalkTo(valuex, valuey, valuez, stopdistance, FlyOrWalk)
+    function FlyOrWalkTo(valuex, valuey, valuez, stopdistance, FlyOrWalk)
         function MeshCheck()
             function Truncate1Dp(num)
                 return truncate and ("%.1f"):format(num) or num
@@ -46,6 +46,13 @@ Hey! If you're reading this you're probably looking for a place that a lot of co
         LogInfo("[WalkTo] Completed")
     end
 ```
+<p>example</p>
+
+```lua
+FlyOrWalkTo(-242.07663, -43.815063, 665.1687, 1, true) --Flies to Coordinates
+FlyOrWalkTo(-162.892, 0.922, -30.488, 3, false) --Walks to coordinates
+```
+
 </details>
 
 <details>
