@@ -52,19 +52,19 @@ yield("/echo Get Node Text: " .. VariableNameHere)
 
 # Nested Node Text
 
-Lets say that there is a text that's hidden with a node (in this case, it's node 8, and it's reading the description of the quest)
+Lets say that there is a text that's hidden with a node (in this case, it's node 21, and it's reading the description of the quest)
 
-![image](https://github.com/Jaksuhn/SomethingNeedDoing/assets/103514618/1bb639dc-4a62-41af-80cf-3a6c68ced9aa)
+![image](https://github.com/user-attachments/assets/13b7e85a-f84d-48b7-b92a-24c4badea56c)
 
 To access this text, you need to scroll down to the blue text "Node List" and click it to expand its contents:
 
-![image](https://github.com/Jaksuhn/SomethingNeedDoing/assets/103514618/f3683f93-1da1-490c-a1fa-4bab9c176a7f)
+![image](https://github.com/user-attachments/assets/1fff5331-466e-429a-a33a-236ba434d0c1)
 
 This node right here, whenever you hover over it, is the text node that corresponds with the subtext under "Reunited at Last"
 
 If you want to save this text as a variable and echo it out to chat, you would use:
 ```lua
-VariableNameHere = GetNodeText("_ToDoList", 17, 2)
+VariableNameHere = GetNodeText("_ToDoList", 21, 3)
 
 yield("/echo Get Node Text: " .. VariableNameHere)
 ```
