@@ -558,13 +558,14 @@ exchange_item_table = {
 
 min_scrip_for_exchange = 20
 --scrip_exchange_category = 2
---0 is Gear,
--- 1 is Master Recepies/Materials/Misc
--- 2 is Materia
+--3 is Gear, for gatherers
+-- 4 is Master Recepies/Materials/Misc
+-- 5 is Materia
 --scrip_exchange_subcategory = 2
 --1 PURPLE scrips
 --2 ORANGE scrips
 --scrip_exchange_item_to_buy_row = 0
+no from the top, starting with 0, so for crafters
 --0: "Craftsman's Competence Materia XII"
 --1: "Craftsman's Cunning Materia XII"
 --2: "Craftsman's Command Materia XII"
