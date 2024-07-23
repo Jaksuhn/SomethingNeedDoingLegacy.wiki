@@ -577,7 +577,7 @@ CollectableAppraiserScripExchange()
 </details>
 <details>
   <summary>DoAR</summary>
-  <p>Goes to Retainer bell to do retainers using autoretainer.</p>
+  <p>Goes to Retainer bell to do retainers using Autoretainer plugin, requires VNavmesh (search for them if you don't know these plugins).</p>
 
   ```lua
 
@@ -630,9 +630,7 @@ function PathToMB()
 end
 
 function DoAR()
-    yield("0")
     if ARRetainersWaitingToBeProcessed(allCharacters) and do_ar then
-        yield("1")
         timeout_start = os.clock()
         if PathIsRunning() then
             repeat
@@ -649,9 +647,7 @@ function DoAR()
            until IsPlayerAvailable() or (os.clock() - timeout_start > timeout_threshold)
         end
         
-        yield("2")
         PathToMB()
-        yield("3")
         yield("/wait "..interval_rate*3)
         yield("/target Summoning Bell")
         yield("/wait "..interval_rate*3)
