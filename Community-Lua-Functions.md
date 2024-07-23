@@ -699,6 +699,7 @@ DoAR()
 <details>
   <summary>Get Target name</summary>
   <p>Gets Target's name and returns it to chat.</p>
+
 ```lua
 yield("Target Name: "..tostring(GetTargetName()))
 ```
