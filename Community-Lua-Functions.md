@@ -517,7 +517,6 @@ function CollectableAppraiserScripExchange()
         ScripExchange()
     end
 end
-CollectableAppraiserScripExchange()
 ```
 <p>Example usage</p>
 
