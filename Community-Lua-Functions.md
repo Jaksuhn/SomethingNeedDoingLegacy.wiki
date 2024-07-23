@@ -577,6 +577,8 @@ CollectableAppraiserScripExchange()
 </details>
 
 <details>
+<summary>DoAR</summary>
+  <p>Goes to Retainer Bell to do Retainers using Autoretainers.</p>
 ```lua allCharacters = false
 interval_rate = 0.1
 timeout_threshold=10
