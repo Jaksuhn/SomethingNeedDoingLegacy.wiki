@@ -576,7 +576,121 @@ CollectableAppraiserScripExchange()
 ```
 </details>
 
+```lua
+allCharacters = false
+interval_rate = 0.1
+timeout_threshold=10
+do_ar=true
+paths_to_mb = {
+    { -124.703, 18.00, 19.887, 129 }, -- Path to Retainer Bells
+    { 168.72,   15.5,  -100.06, 132 },
+    { 146.760,  4,     -42.992,130 } -- This path is used in the example
+}
 
+function PathToMB()
+ 
+    TeleportToGCTown()
+    local gc_no = GetPlayerGC()
+    if gc_no == 1 then
+        local zoneid = paths_to_mb[1][4]
+        local x = paths_to_mb[1][1]
+        local y = paths_to_mb[1][2]
+        local z = paths_to_mb[1][3]
+        repeat
+             yield("/wait "..interval_rate)
+        until (zoneid == GetZoneID()) and (not GetCharacterCondition(27)) and (not GetCharacterCondition(45)) and (not GetCharacterCondition(51))
+        yield("/wait " .. interval_rate * 50)
+        PathfindAndMoveTo(x, y, z, false)
+
+    elseif gc_no == 2 then
+        local zoneid = paths_to_mb[2][4]
+        local x = paths_to_mb[2][1]
+        local y = paths_to_mb[2][2]
+        local z = paths_to_mb[2][3]
+        repeat
+             yield("/wait "..interval_rate)
+        until (zoneid == GetZoneID()) and (not GetCharacterCondition(27)) and (not GetCharacterCondition(45)) and (not GetCharacterCondition(51))
+        yield("/li leatherworker")
+        yield("/wait " .. interval_rate * 50)
+        PathfindAndMoveTo(x, y, z, false)
+
+    elseif gc_no == 3 then
+        local zoneid = paths_to_mb[3][4]
+        local x = paths_to_mb[3][1]
+        local y = paths_to_mb[3][2]
+        local z = paths_to_mb[3][3]
+        repeat
+             yield("/wait "..interval_rate)
+        until (zoneid == GetZoneID()) and (not GetCharacterCondition(27)) and (not GetCharacterCondition(45)) and (not GetCharacterCondition(51))
+        yield("/li sapphire")
+        yield("/wait " .. interval_rate * 50)
+        PathfindAndMoveTo(x, y, z, false)
+
+    end
+    yield("/wait "..interval_rate)
+    if PathIsRunning() then
+       repeat
+          yield("/wait "..interval_rate)
+       until not PathIsRunning()
+    end
+end
+
+function DoAR()
+    yield("0")
+    if ARRetainersWaitingToBeProcessed(allCharacters) and do_ar then
+        yield("1")
+        timeout_start = os.clock()
+        if PathIsRunning() then
+            repeat
+               yield("/wait "..interval_rate)
+            until ((not PathIsRunning()) and IsPlayerAvailable()) or (os.clock() - timeout_start > timeout_threshold)
+            yield("/wait "..interval_rate)
+            yield("/vnavmesh stop")
+        end
+        
+        if not IsPlayerAvailable() then
+           timeout_start = os.clock()
+           repeat
+              yield("/wait "..interval_rate)
+           until IsPlayerAvailable() or (os.clock() - timeout_start > timeout_threshold)
+        end
+        
+        yield("2")
+        PathToMB()
+        yield("3")
+        yield("/wait "..interval_rate*3)
+        yield("/target Summoning Bell")
+        yield("/wait "..interval_rate*3)
+
+        if GetTargetName() == "Summoning Bell" and GetDistanceToTarget() <= 4.5 then
+            yield("/interact")
+            yield("/ays multi")
+            yield("/wait "..interval_rate)
+            yield("/ays e")
+            LogInfo("[DoAR] AR Started")
+            while ARRetainersWaitingToBeProcessed(allCharacters) do
+                yield("/wait "..interval_rate)
+            end
+        else
+            yield("No Summoning Bell")
+        end
+        if IsAddonVisible("RetainerList") then
+            yield("/callback RetainerList True -1")
+            yield("/wait "..interval_rate)
+        end
+    
+        if GetTargetName() ~= "" then
+            ClearTarget()
+        end
+        yield("/wait "..interval_rate)
+        yield("/ays multi")
+    end
+end
+```
+<p>Example usage</p>
+```lua
+DoAR()
+```
 ### Useful Code
 
 <details>
