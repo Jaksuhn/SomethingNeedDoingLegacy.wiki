@@ -575,9 +575,9 @@ no from the top, starting with 0, so for crafters
 CollectableAppraiserScripExchange()
 ```
 </details>
+
 <details>
-```lua
-allCharacters = false
+```lua allCharacters = false
 interval_rate = 0.1
 timeout_threshold=10
 do_ar=true
@@ -690,8 +690,7 @@ end
 </details>
 <details>
 <p>Example usage</p>
-```lua
-DoAR()
+```lua DoAR()
 ```
 </details>
 ### Useful Code
@@ -699,7 +698,6 @@ DoAR()
 <details>
   <summary>Get Target name</summary>
   <p>Gets Target's name and returns it to chat.</p>
-
 ```lua
 yield("Target Name: "..tostring(GetTargetName()))
 ```
