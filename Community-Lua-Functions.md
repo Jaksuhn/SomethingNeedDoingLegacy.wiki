@@ -575,19 +575,11 @@ no from the top, starting with 0, so for crafters
 CollectableAppraiserScripExchange()
 ```
 </details>
-
 <details>
-<summary>DoAR</summary>
-  <p>Goes to Retainer Bell to do Retainers using Autoretainers.</p>
-```lua allCharacters = false
-interval_rate = 0.1
-timeout_threshold=10
-do_ar=true
-paths_to_mb = {
-    { -124.703, 18.00, 19.887, 129 }, -- Path to Retainer Bells
-    { 168.72,   15.5,  -100.06, 132 },
-    { 146.760,  4,     -42.992,130 } -- This path is used in the example
-}
+  <summary>TeleportTo</summary>
+  <p>Checks if you are all ready in the area before teleporting to location.  Requires the Teleporter Plugin.</p>
+
+  ```lua
 
 function PathToMB()
  
@@ -689,10 +681,20 @@ function DoAR()
     end
 end
 ```
-</details>
-<details>
-<p>Example usage</p>
-```lua DoAR()
+
+<p>Example usage:</p>
+
+```lua
+allCharacters = false
+interval_rate = 0.1
+timeout_threshold=10
+do_ar=true
+paths_to_mb = {
+    { -124.703, 18.00, 19.887, 129 }, -- Path to Retainer Bells
+    { 168.72,   15.5,  -100.06, 132 },
+    { 146.760,  4,     -42.992,130 } -- This path is used in the example
+}
+DoAR
 ```
 </details>
 ### Useful Code
