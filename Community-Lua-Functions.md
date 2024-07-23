@@ -576,8 +576,8 @@ CollectableAppraiserScripExchange()
 ```
 </details>
 <details>
-  <summary>TeleportTo</summary>
-  <p>Checks if you are all ready in the area before teleporting to location.  Requires the Teleporter Plugin.</p>
+  <summary>DoAR</summary>
+  <p>Goes to Retainer bell to do retainers using autoretainer.</p>
 
   ```lua
 
@@ -694,7 +694,7 @@ paths_to_mb = {
     { 168.72,   15.5,  -100.06, 132 },
     { 146.760,  4,     -42.992,130 } -- This path is used in the example
 }
-DoAR
+DoAR()
 ```
 </details>
 ### Useful Code
