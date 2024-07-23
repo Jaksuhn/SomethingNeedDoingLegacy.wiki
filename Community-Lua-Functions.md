@@ -693,7 +693,7 @@ paths_to_mb = {
 DoAR()
 ```
 </details>
-### Useful Code
+**Useful Code**
 
 <details>
   <summary>Get Target name</summary>
@@ -707,7 +707,7 @@ yield("Target Name: "..tostring(GetTargetName()))
   <summary>Current Zone ID</summary>
   <p>Gets the Current Zone ID and returns it to chat.</p>
 
-  ```lua
+```lua
 yield("InZone: " .. tostring(GetZoneID()))
 ```
 </details>
@@ -716,7 +716,7 @@ yield("InZone: " .. tostring(GetZoneID()))
   <summary>Target Position</summary>
   <p>Gets the Current Targets X Y Z and returns it to chat.</p>
 
-  ```lua
+```lua
 yield("/e ------------------------------------------------------")
 x = ("%.1f"):format(GetTargetRawXPos())
 y = ("%.1f"):format(GetTargetRawYPos())
@@ -730,7 +730,8 @@ yield("/e ------------------------------------------------------")
   <summary>Players Position</summary>
   <p>Gets the Players X Y Z and returns it to chat.</p>
 
-  ```lua
+```lua
+
 yield("/e ------------------------------------------------------")
 x = ("%.1f"):format(GetPlayerRawXPos())
 y = ("%.1f"):format(GetPlayerRawYPos())
