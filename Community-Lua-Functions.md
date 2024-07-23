@@ -475,7 +475,8 @@ for i, reward in ipairs(exchange_item_table) do
     if scrips_owned >= min_scrip_for_exchange then
         scrip_shop_item_row = scrip_exchange_item_to_buy_row + 21
         scrip_item_number_to_buy = scrips_owned // collectible_scrip_price
-        yield("/callback InclusionShop true 14 " .. scrip_exchange_item_to_buy_row .. " " .. scrip_item_number_to_buy)
+        local scrip_item_number_to_buy_final = math.min(scrip_item_number_to_buy,99)
+        yield("/callback InclusionShop true 14 " .. scrip_exchange_item_to_buy_row .. " " .. scrip_item_number_to_buy_final)
         yield("/wait " .. interval_rate * 5)
         if IsAddonVisible("ShopExchangeItemDialog") then
             yield("/callback ShopExchangeItemDialog true 0")
@@ -551,8 +552,9 @@ collectible_item_table =
 }
 --scrip_exchange_category,scrip_exchange_subcategory,scrip_exchange_item_to_buy_row, collectible_scrip_price
 exchange_item_table = {
-    { 4, 8, 3, 5 },  --what to spend orange on (aethersands, 2 is sunglit, 4 is mythroot and so on)                   --only 1 item to spend orange scrips on and one time to purple scrips on
-    { 4, 1, 0, 20 },  --what to spend purple on (high cordials)
+    { 4, 7, 3, 200 },  --what to spend orange on (aethersands, 2 is sunglit, 4 is mythroot and so on) this will buy mythroot aethersand
+--only 1 item to spend orange scrips on and one time to purple scrips on
+    { 4, 1, 0, 20 },  --what to spend purple on (will buy high cordials)
 }
 
 
