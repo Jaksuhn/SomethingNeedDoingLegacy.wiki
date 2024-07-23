@@ -383,7 +383,7 @@ MateriaExtract()
   <p>Turns in given collectible and Exchanges scrips for set items</p>
 
   ```lua
-  function CollectableAppraiser()
+function CollectableAppraiser()
     while not IsAddonVisible("CollectablesShop") and not IsAddonReady("CollectablesShop") do
         if GetTargetName() ~= "Collectable Appraiser" then
             yield("/target Collectable Appraiser")
@@ -394,24 +394,42 @@ MateriaExtract()
         end
         yield("/wait " .. interval_rate)
     end
+    yield("/wait " .. interval_rate * 10)
 
-    if GetItemCount(collectible_item_id) > 0 then
-        yield("/callback CollectablesShop true 14 " .. job_for_turnin)
-        yield("/wait " .. interval_rate)
-        yield("/callback CollectablesShop true 12 " .. collectible_to_turnin_row)
-        yield("/wait " .. interval_rate)
-        scrips_owned = tonumber(GetNodeText("CollectablesShop", turnins_scrip_type, 1):gsub(",", ""):match("^([%d,]+)/"))
 
-        while (scrips_owned <= scrip_overcap_limit) and (not IsAddonVisible("SelectYesno")) and (GetItemCount(collectible_item_id) > 0) do
-            yield("/callback CollectablesShop true 15 0")
-            yield("/wait " .. interval_rate*2)
-            scrips_owned = tonumber(GetNodeText("CollectablesShop", turnins_scrip_type, 1):gsub(",", ""):match(
-                "^([%d,]+)/"))
+    local orange_scrips_raw = GetNodeText("CollectablesShop", 39, 1):gsub(",", ""):match("^([%d,]+)/")
+    local purple_scrips_raw = GetNodeText("CollectablesShop", 38, 1):gsub(",", ""):match("^([%d,]+)/")
+
+    local orange_scrips = tonumber(orange_scrips_raw)
+    local purple_scrips = tonumber(purple_scrips_raw)
+
+    if (orange_scrips < scrip_overcap_limit) and (purple_scrips < scrip_overcap_limit) then
+        for i, item in ipairs(collectible_item_table) do
+            local collectible_to_turnin_row = item[1]
+            local collectible_item_id = item[2]
+            local job_for_turnin = item[3]
+            local turnins_scrip_type = item[4]
+            yield("Turnin in: " .. collectible_item_id)
+            if GetItemCount(collectible_item_id) > 0 then
+                yield("/callback CollectablesShop true 14 " .. job_for_turnin)
+                yield("/wait " .. interval_rate)
+                yield("/callback CollectablesShop true 12 " .. collectible_to_turnin_row)
+                yield("/wait " .. interval_rate)
+                scrips_owned = tonumber(GetNodeText("CollectablesShop", turnins_scrip_type, 1):gsub(",", ""):match("^([%d,]+)/"))
+                while (scrips_owned <= scrip_overcap_limit) and (not IsAddonVisible("SelectYesno")) and (GetItemCount(collectible_item_id) > 0) do
+                    --iyield("ITEM: " .. collectible_item_id .. " Qty: " .. GetItemCount(collectible_item_id))
+                    yield("/callback CollectablesShop true 15 0")
+                    yield("/wait " .. interval_rate * 2)
+                    scrips_owned = tonumber(GetNodeText("CollectablesShop", turnins_scrip_type, 1):gsub(",", ""):match("^([%d,]+)/"))
+                end --will break if either orange or purple scrip limit cap reached
+                yield("/wait " .. interval_rate)
+            end
+            yield("/wait " .. interval_rate)
+            if IsAddonVisible("SelectYesno") then
+                yield("/callback SelectYesno true 1")
+                break
+            end
         end
-        yield("/wait " .. interval_rate)
-    end
-    if IsAddonVisible("SelectYesno") then
-        yield("/callback SelectYesno true 1")
     end
     yield("/wait " .. interval_rate)
     yield("/callback CollectablesShop true -1")
@@ -435,7 +453,16 @@ function ScripExchange()
         yield("/wait " .. interval_rate)
     end
 
+    yield("/wait " .. interval_rate*10)
+
     --EXCHANGE CATEGORY--
+for i, reward in ipairs(exchange_item_table) do
+    local scrip_exchange_category = reward[1]
+    local scrip_exchange_subcategory = reward[2]
+    local scrip_exchange_item_to_buy_row = reward[3]
+    local collectible_scrip_price = reward[4]
+    yield("Price:"..collectible_scrip_price)
+
     yield("/wait " .. interval_rate * 5)
     yield("/callback InclusionShop true 12 " .. scrip_exchange_category)
     yield("/wait " .. interval_rate)
@@ -455,6 +482,7 @@ function ScripExchange()
             yield("/wait " .. interval_rate)
         end
     end
+end
     --EXCHANGE CLOSE--
     yield("/wait " .. interval_rate)
     yield("/callback InclusionShop true -1")
@@ -465,53 +493,79 @@ function ScripExchange()
     end
 end
 
-function CollectableAppraiserScripExchange()
-    if IsPlayerAvailable() and do_scrips then
-        while GetItemCount(collectible_item_id) >= min_items_before_turnins do
-            CollectableAppraiser()
-            yield("/wait " .. interval_rate*5)
-            ScripExchange()
-            yield("/wait " .. interval_rate*5)
+
+
+function CanTurnin()
+    local flag = false
+    for i, item in ipairs(collectible_item_table) do
+        local collectible_item_id = item[2]
+        if GetItemCount(collectible_item_id) >= min_items_before_turnins then
+            flag = true --turnin even if one item is available for turnins
         end
     end
-end 
+    return flag
+end
+function CollectableAppraiserScripExchange()
+    if IsPlayerAvailable() and do_scrips then
+        while CanTurnin() do
+            CollectableAppraiser()
+            yield("/wait " .. interval_rate*20)
+            ScripExchange()
+            yield("/wait " .. interval_rate*20)
+        end
+        yield("/wait " .. interval_rate*10)
+        ScripExchange()
+    end
+end
+CollectableAppraiserScripExchange()
 ```
 <p>Example usage</p>
 
 ```lua
+min_items_before_turnins=1
 timeout_threshold = 10
 interval_rate = 0.1
 do_scrips = true
+scrip_overcap_limit = 3900
+--collectible_to_turnin_row, item_id, job_for_turnin, turnin_scrip_type
+collectible_item_table =
+{
+    --MINER
+    --orange scips --39 for orange scrips
+    { 0, 43922, 8, 39 },                    --ra'kaznar ore
+    { 1, 43923, 8, 39 },                    --ash soil
+    { 3, 43921, 8, 39 },                    --magnesite ore
+    --BOTANIST
+    { 0, 43929, 9, 39 },                    --acacia log
+    { 1, 43930, 9, 39 },                    --windsbalm bay lef
+    { 3, 43928, 9, 39 },                    --dark mahagony
 
-min_items_before_turnins = 1
-collectible_item_id = 44232
-scrip_overcap_limit = 3900 
---max scripts till you want to turn in before stopping
---COLLECTABLE APPRAISER------------------------------------
-turnins_scrip_type = 39
--- 39 Orange scrips
--- 38 Purple scrips
-scrip_item_to_buy = 0
---0: "Craftsman's Competence Materia XII"
---1: "Craftsman's Cunning Materia XII"
---2: "Craftsman's Command Materia XII"
-job_for_turnin = 7 -- 6: ALC
--- 7: CUL
--- 8: MIN
--- 9: BTN
--- 10: FSH
-collectible_to_turnin_row = 0 --item row on colletible list and so on (Ex for CUL its tacos)
---SCRIP EXCHANGE-------------------------------------------
-min_scrip_for_exchange = 500
-collectible_scrip_price = 500
-scrip_exchange_category = 2
+    --MINER
+    --white scips --38 for white scrips
+    { 4, 44233, 8, 38 },                    --white gold ore
+    { 5, 43920, 8, 38 },                    --gold ore
+    { 6, 43919, 8, 38 },                    --dark amber
+    --BOTANIST
+    { 4, 44234, 9, 38 },                    --acacia bark
+    { 5, 43927, 9, 38 },                    --kukuru beans
+    { 6, 43926, 9, 38 }                     --mountain flax
+}
+--scrip_exchange_category,scrip_exchange_subcategory,scrip_exchange_item_to_buy_row, collectible_scrip_price
+exchange_item_table = {
+    { 4, 8, 3, 5 },  --what to spend orange on (aethersands, 2 is sunglit, 4 is mythroot and so on)                   --only 1 item to spend orange scrips on and one time to purple scrips on
+    { 4, 1, 0, 20 },  --what to spend purple on (high cordials)
+}
+
+
+min_scrip_for_exchange = 20
+--scrip_exchange_category = 2
 --0 is Gear,
 -- 1 is Master Recepies/Materials/Misc
 -- 2 is Materia
-scrip_exchange_subcategory = 2
+--scrip_exchange_subcategory = 2
 --1 PURPLE scrips
 --2 ORANGE scrips
-scrip_exchange_item_to_buy_row = 2
+--scrip_exchange_item_to_buy_row = 0
 --0: "Craftsman's Competence Materia XII"
 --1: "Craftsman's Cunning Materia XII"
 --2: "Craftsman's Command Materia XII"
