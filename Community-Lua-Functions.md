@@ -8,27 +8,28 @@ Hey! If you're reading this you're probably looking for a place that a lot of co
 
   ```lua
 -- needs vnavmesh
-    function MoveTo(valuex, valuey, valuez, stopdistance, FlyOrWalk)
-        function MeshCheck()
-            function Truncate1Dp(num)
-                return truncate and ("%.1f"):format(num) or num
-            end
-            local was_ready = NavIsReady()
-            if not NavIsReady() then
-                while not NavIsReady() do
-                    LogInfo("[Debug]Building navmesh, currently at " .. Truncate1Dp(NavBuildProgress() * 100) .. "%")
-                    yield("/wait 1")
-                    local was_ready = NavIsReady()
-                    if was_ready then
-                        LogInfo("[Debug]Navmesh ready!")
-                    end
-                end
-            else
-                LogInfo("[Debug]Navmesh ready!")
-            end
+function MoveTo(valuex, valuey, valuez, stopdistance, FlyOrWalk)
+    function MeshCheck()
+        function Truncate1Dp(num)
+            return truncate and ("%.1f"):format(num) or num
         end
-        MeshCheck()
-        if FlyOrWalk then
+        local was_ready = NavIsReady()
+        if not NavIsReady() then
+            while not NavIsReady() do
+                LogInfo("[Debug]Building navmesh, currently at " .. Truncate1Dp(NavBuildProgress() * 100) .. "%")
+                yield("/wait 1")
+                local was_ready = NavIsReady()
+                if was_ready then
+                    LogInfo("[Debug]Navmesh ready!")
+                end
+            end
+        else
+            LogInfo("[Debug]Navmesh ready!")
+        end
+    end
+    MeshCheck()
+    if FlyOrWalk then
+        if TerritorySupportsMounting() then
             while GetCharacterCondition(4, false) do
                 yield("/wait 0.1")
                 if GetCharacterCondition(27) then
@@ -44,14 +45,18 @@ Hey! If you're reading this you're probably looking for a place that a lot of co
                 PathfindAndMoveTo(valuex, valuey, valuez, false) -- walking
             end
         else
+            LogInfo("[MoveTo] Can't mount trying to walk.")
             PathfindAndMoveTo(valuex, valuey, valuez, false) -- walking
         end
-        while ((PathIsRunning() or PathfindInProgress()) and GetDistanceToPoint(valuex, valuey, valuez) > stopdistance) do
-            yield("/wait 0.3")
-        end
-        PathStop()
-        LogInfo("[MoveTo] Completed")
+    else
+        PathfindAndMoveTo(valuex, valuey, valuez, false) -- walking
     end
+    while ((PathIsRunning() or PathfindInProgress()) and GetDistanceToPoint(valuex, valuey, valuez) > stopdistance) do
+        yield("/wait 0.3")
+    end
+    PathStop()
+    LogInfo("[MoveTo] Completed")
+end
 ```
 <p>Example usage:</p>
 
