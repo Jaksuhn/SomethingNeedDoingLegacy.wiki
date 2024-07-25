@@ -626,7 +626,7 @@ Void UseAutoHookAnonymousPreset(String preset)
 Void DeletedSelectedAutoHookPreset()
 ```
 ```lua
-Void DeleteAl1AutoHookAnonymousPresets()
+Void DeleteAllAutoHookAnonymousPresets()
 ```
 ```lua
 Boolean DeliveroolsTurnInRunning()
