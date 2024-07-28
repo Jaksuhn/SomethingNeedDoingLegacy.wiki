@@ -76,6 +76,7 @@ There are some scripts that might not be included in the main repo, you can find
 * [Place Housing Items From Storage | Author - Em](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/PlaceHousingItemsFromStorage.txt) <-- If you ever relocate and don't want to click 400 times to place items from your storage for Makeplace
 * [update FC points | Author - McVaxius](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/updateFCpoints_McVaxius.lua) <-- purpose to update allgan tools with all your FC points from all of your FCs
 * [Mutamixer](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/Mutamixer.lua) <-- Basic Mutamix materia upgrade script. See commented lines at the top for usage.
+* [Buy Retainer Job Books](https://github.com/LeChuckXIV/xivstuff/blob/main/Something%20Need%20Doing/LUA/vocate.lua) <-- Quickly buy retainer books from Retainer Vocates so you don't have to.
 
 ## Jokes/Misc 
 * [Dad Joke Script](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/Jokes.lua) <-- It's a jokes script, I hope you like dad jokes!
