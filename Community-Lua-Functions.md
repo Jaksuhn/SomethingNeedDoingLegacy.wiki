@@ -387,18 +387,18 @@ function CollectableAppraiser()
     while not IsAddonVisible("CollectablesShop") and not IsAddonReady("CollectablesShop") do
         if GetTargetName() ~= "Collectable Appraiser" then
             yield("/target Collectable Appraiser")
-        elseif not IsAddonVisible("SelectIconString") then
+        elseif not IsAddonVisible("SelectIconString1") then
             yield("/interact")
         else
-            yield("/callback SelectIconString true 0")
+            yield("/callback SelectIconString1 true 0")
         end
         yield("/wait " .. interval_rate)
     end
     yield("/wait " .. interval_rate * 10)
 
 
-    local orange_scrips_raw = GetNodeText("CollectablesShop", 39, 1):gsub(",", ""):match("^([%d,]+)/")
-    local purple_scrips_raw = GetNodeText("CollectablesShop", 38, 1):gsub(",", ""):match("^([%d,]+)/")
+    local orange_scrips_raw = GetNodeText("CollectablesShop", -1, 1):gsub(",", ""):match("^([%d,]+)/")
+    local purple_scrips_raw = GetNodeText("CollectablesShop", -2, 1):gsub(",", ""):match("^([%d,]+)/")
 
     local orange_scrips = tonumber(orange_scrips_raw)
     local purple_scrips = tonumber(purple_scrips_raw)
@@ -418,21 +418,21 @@ function CollectableAppraiser()
                 scrips_owned = tonumber(GetNodeText("CollectablesShop", turnins_scrip_type, 1):gsub(",", ""):match("^([%d,]+)/"))
                 while (scrips_owned <= scrip_overcap_limit) and (not IsAddonVisible("SelectYesno")) and (GetItemCount(collectible_item_id) > 0) do
                     --iyield("ITEM: " .. collectible_item_id .. " Qty: " .. GetItemCount(collectible_item_id))
-                    yield("/callback CollectablesShop true 15 0")
+                    yield("/callback CollectablesShop true 17 0")
                     yield("/wait " .. interval_rate * 2)
                     scrips_owned = tonumber(GetNodeText("CollectablesShop", turnins_scrip_type, 1):gsub(",", ""):match("^([%d,]+)/"))
                 end --will break if either orange or purple scrip limit cap reached
                 yield("/wait " .. interval_rate)
             end
             yield("/wait " .. interval_rate)
-            if IsAddonVisible("SelectYesno") then
-                yield("/callback SelectYesno true 1")
+            if IsAddonVisible("Selectyesno") then
+                yield("/callback Selectyesno true 2")
                 break
             end
         end
     end
     yield("/wait " .. interval_rate)
-    yield("/callback CollectablesShop true -1")
+    yield("/callback CollectablesShopo true -1")
 
     if GetTargetName() ~= "" then
         ClearTarget()
@@ -464,9 +464,9 @@ for i, reward in ipairs(exchange_item_table) do
     yield("Price:"..collectible_scrip_price)
 
     yield("/wait " .. interval_rate * 5)
-    yield("/callback InclusionShop true 12 " .. scrip_exchange_category)
+    yield("/callback InclusionShop true 15 " .. scrip_exchange_category)
     yield("/wait " .. interval_rate)
-    yield("/callback InclusionShop true 13 " .. scrip_exchange_subcategory)
+    yield("/callback InclusionShop true 14 " .. scrip_exchange_subcategory)
     yield("/wait " .. interval_rate)
 
     --EXCHANGE PURCHASE--
@@ -476,7 +476,7 @@ for i, reward in ipairs(exchange_item_table) do
         scrip_shop_item_row = scrip_exchange_item_to_buy_row + 21
         scrip_item_number_to_buy = scrips_owned // collectible_scrip_price
         local scrip_item_number_to_buy_final = math.min(scrip_item_number_to_buy,99)
-        yield("/callback InclusionShop true 14 " .. scrip_exchange_item_to_buy_row .. " " .. scrip_item_number_to_buy_final)
+        yield("/callback InclusionShop true 15 " .. scrip_exchange_item_to_buy_row .. " " .. scrip_item_number_to_buy_final)
         yield("/wait " .. interval_rate * 5)
         if IsAddonVisible("ShopExchangeItemDialog") then
             yield("/callback ShopExchangeItemDialog true 0")
@@ -510,11 +510,11 @@ function CollectableAppraiserScripExchange()
     if IsPlayerAvailable() and do_scrips then
         while CanTurnin() do
             CollectableAppraiser()
-            yield("/wait " .. interval_rate*20)
+            yield("/wait " .. interval_rate)
             ScripExchange()
-            yield("/wait " .. interval_rate*20)
+            yield("/wait " .. interval_rate)
         end
-        yield("/wait " .. interval_rate*10)
+        yield("/wait " .. interval_rate)
         ScripExchange()
     end
 end
@@ -524,7 +524,7 @@ end
 ```lua
 min_items_before_turnins=1
 timeout_threshold = 10
-interval_rate = 0.1
+interval_rate = 0.01
 do_scrips = true
 scrip_overcap_limit = 3900
 --collectible_to_turnin_row, item_id, job_for_turnin, turnin_scrip_type
