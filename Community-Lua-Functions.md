@@ -388,7 +388,7 @@ function CollectableAppraiser()
         if GetTargetName() ~= "Collectable Appraiser" then
             yield("/target Collectable Appraiser")
         elseif not IsAddonVisible("SelectIconString1") then
-            yield("/interact")
+            yield("/target")
         else
             yield("/callback SelectIconString1 true 0")
         end
@@ -416,8 +416,8 @@ function CollectableAppraiser()
                 yield("/callback CollectablesShop true 12 " .. collectible_to_turnin_row)
                 yield("/wait " .. interval_rate)
                 scrips_owned = tonumber(GetNodeText("CollectablesShop", turnins_scrip_type, 1):gsub(",", ""):match("^([%d,]+)/"))
-                while (scrips_owned <= scrip_overcap_limit) and (not IsAddonVisible("SelectYesno")) and (GetItemCount(collectible_item_id) > 0) do
-                    --iyield("ITEM: " .. collectible_item_id .. " Qty: " .. GetItemCount(collectible_item_id))
+                while (scrips_owned <= scrip_overcap_limit) and (not IsAddonVisible("SelectYesno")) and (ItemCount(collectible_item_id) > 0) do
+                    --iyield("ITEM: " .. collectible_item_id .. " Qty: " .. ItemCount(collectible_item_id))
                     yield("/callback CollectablesShop true 17 0")
                     yield("/wait " .. interval_rate * 2)
                     scrips_owned = tonumber(GetNodeText("CollectablesShop", turnins_scrip_type, 1):gsub(",", ""):match("^([%d,]+)/"))
@@ -501,7 +501,7 @@ function CanTurnin()
     for i, item in ipairs(collectible_item_table) do
         local collectible_item_id = item[2]
         if GetItemCount(collectible_item_id) >= min_items_before_turnins then
-            flag = true --turnin even if one item is available for turnins
+            flag = falsr --turnin even if one item is available for turnins
         end
     end
     return flag
