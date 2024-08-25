@@ -78,6 +78,7 @@ There are some scripts that might not be included in the main repo, you can find
 * [Mutamixer](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/Mutamixer.lua) <-- Basic Mutamix materia upgrade script. See commented lines at the top for usage.
 * [Buy Retainer Job Books](https://github.com/LeChuckXIV/xivstuff/blob/main/Something%20Need%20Doing/LUA/vocate.lua) <-- Quickly buy retainer books from Retainer Vocates so you don't have to.
 * [Hunt Train Scouter](https://github.com/LeChuckXIV/xivstuff/blob/main/Something%20Need%20Doing/LUA/huntscouter.lua) <-- Automatically scout a train for you
+* [Hunt Log Doer](https://github.com/CacahuetesManu/SND/tree/main/Hunt%20Log%20Doer) <-- Completes your hunt log.
 
 ## Jokes/Misc 
 * [Dad Joke Script](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/Jokes.lua) <-- It's a jokes script, I hope you like dad jokes!
