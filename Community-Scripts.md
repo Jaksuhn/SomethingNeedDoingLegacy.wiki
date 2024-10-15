@@ -1,6 +1,6 @@
 This is meant to break down what is in each section/folder within the script, and have it visible all in one page.
 
-There are some scripts that might not be included in the main repo, you can find them at:
+There are some scripts that might not be included in the main repo, you can find them at: testing
 
 [plottingCreeper's Repo](https://github.com/plottingCreeper/FFXIV-scripts-and-macros/)
 
