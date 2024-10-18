@@ -26,6 +26,7 @@ There are some scripts that might not be included in the main repo, you can find
 * [Simple GC TurnIn V2](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/AutoRetainer%20Companions/SimpleGCTurnInV2.lua)
 * [Simple GC TurnIn | Author -  McVaxius](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/AutoRetainer%20Companions/SimpleGCTurnIn.lua) <-- Send all retainers to do gc stuff, return home and turn multi back on
 * [Triple Triad Then Multi | Author -  McVaxius](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/AutoRetainer%20Companions/TripleTriadThenMulti_McVaxius.lua) <-- Run TT a bit before bed. make your own Vislands and use 1 radius for them.
+* [Overseer | Author - CurlyWorm, WigglyMuffin](https://github.com/WigglyMuffin/SNDScripts/tree/main/Scripts/Overseer) <-- An AutoRetainer helper, has submersible part swapping, new submersible creation, unlock/point plan management and retainer management (and more).
 
 ## Dungeons
 
@@ -92,3 +93,4 @@ There are some scripts that might not be included in the main repo, you can find
 * [Miner + Botanist Leveling in Diadem | Author - Ice](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Quests%20And%20Levelling/Miner%20%26%20Botanist%20Leveling.lua) <-- Full automation of Diadem, to allow leveling of an item. You need to initially click the first item you want to gather here, but afterwards can just walk away.
 * [Slupe Visland Config](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Quests%20And%20Levelling/slurpe's_visland_config.json) <-- A custom island config that Slurpe made) <-- Full automation of Diadem, to allow leveling of an item. You need to initially click the first item you want to gather here, but afterwards can just walk away.
 * [Slupe Visland Config](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Quests%20And%20Levelling/slurpe's_visland_config.json) <-- A custom island config that Slurpe made
+* [Questionable Companion | Author - CurlyWorm, WigglyMuffin](https://github.com/WigglyMuffin/SNDScripts/tree/main/Scripts/Questionable%20Companion) <-- Helps with your Questionable plugin usage, has automatic duty support dungeon queueing, solo instance automation and vnavmesh stuck checking (and more).
