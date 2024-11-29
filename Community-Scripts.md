@@ -10,6 +10,8 @@ There are some scripts that might not be included in the main repo, you can find
 
 [UcanPatates's Repo](https://github.com/UcanPatatess/SND-FullAuto)
 
+[pot0to's Repo](https://github.com/pot0to/pot0to-SND-Scripts/)
+
 [Callback Guide (What used to be pcalls)](https://github.com/Jaksuhn/SomethingNeedDoing/wiki/Callback-and-How-to-use-them)
 
 # Community Scripts
