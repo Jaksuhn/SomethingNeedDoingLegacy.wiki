@@ -43,8 +43,8 @@ There are some scripts that might not be included in the main repo, you can find
 ## Gathering
 
 * [Auto Collectables - Single Run | Author - LeafFriend, Em](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Gathering/AutoCollectables_SingleRun.lua)  <-- General collectables script for MIN/BTN, based on auto gather collectables for the miner or botanist relic steps from Em
-* [Legendary Farmer | Author Ahernika](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Gathering/LegendaryFarmer-1.0.4.lua) <-- Gathers collectables for MIN/BOT, turns them in for scrips and items
-* [Fishing Gatherer Scrips | Author pot0to](https://github.com/pot0to/pot0to-SND-Scripts/blob/main/Crafters%20and%20Gatherers/FishingGathererScrips.lua) <-- Fishes for collectables and turns them in for scrips and items
+* [Legendary Farmer | Author - Ahernika](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Gathering/LegendaryFarmer-1.0.4.lua) <-- Gathers collectables for MIN/BOT, turns them in for scrips and items
+* [Fishing Gatherer Scrips | Author - pot0to](https://github.com/pot0to/pot0to-SND-Scripts/blob/main/Crafters%20and%20Gatherers/FishingGathererScrips.lua) <-- Fishes for collectables and turns them in for scrips and items
 * [Auto Ocean Fishing | Author -  slurpe](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Gathering/AutoOceanFishing_slurpe.lua) <-- It teleport to Limsa then get a fishing spot, run to near by bell waiting for retainer. Then check is it on the boat yet once on the boat run to edge start casting
 * [Deluxe Ocean Fishing Char Swapping | Author -  MxVaxius](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Gathering/DeluxeOceanFishingCharSwapping_MxVaxius.lua)
 * [Diadem Reentry | Author -  Caeoltoiri](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Gathering/DiademReentry_Caeoltoiri.lua) <-- Diadem Re entry
