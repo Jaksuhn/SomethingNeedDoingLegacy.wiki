@@ -68,7 +68,6 @@ There are some scripts that might not be included in the main repo, you can find
 ## Misc
 
 * [Auto Buy Chocobo Skills | Author - McVaxius](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/AutoBuyChocoboSkills_McVaxius.lua) <-- while keeping companion window open and on skil tab itwill auto buy from the healer path.
-* [Buy SEAL BUFFS | Author - McVaxius](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/buySEALBUFFS_McVaxius.lua)
 * [Deep Dungeon Intuition Farm | Author - Ice](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/Deep%20Dungeon%20Inuition%20Farm.lua)
 * [Fate Farming | Author - Prawellp](https://github.com/Prawellp/FFXIV-SND/blob/main/Fate%20Farming.lua) <-- Fate farmer created by Prawellp, flies between the fates in the area and clears them with Rotation solver and Navmesh (and a little bit of black magic ;o)
 * [Fate Farming | Author - pot0to](https://github.com/pot0to/pot0to-SND-Scripts/tree/main/Fate%20Farming) <-- very experimental version, includes npc fates and bonus priorities
