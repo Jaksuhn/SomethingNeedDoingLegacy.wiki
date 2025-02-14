@@ -85,11 +85,11 @@ There are some scripts that might not be included in the main repo, you can find
 * [Buy Retainer Job Books](https://github.com/LeChuckXIV/xivstuff/blob/main/Something%20Need%20Doing/LUA/vocate.lua) <-- Quickly buy retainer books from Retainer Vocates so you don't have to.
 * [Hunt Train Scouter](https://github.com/LeChuckXIV/xivstuff/blob/main/Something%20Need%20Doing/LUA/huntscouter.lua) <-- Automatically scout a train for you
 * [Hunt Log Doer](https://github.com/CacahuetesManu/SND/tree/main/Hunt%20Log%20Doer) <-- Completes your hunt log.
+* [Alexandrite Farming](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/AlexandriteFarming.lua) <-- Farms Alexandrites for ARR relic weapons
 
 ## Jokes/Misc 
 * [Dad Joke Script](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/Jokes.lua) <-- It's a jokes script, I hope you like dad jokes!
 * [Leylines Speach](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/Leylines%20Speech.lua) <-- You rememebr that meme speach about the BLM placing their Leylines?... yeah it's that.
-* [Alexandrite Farming](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/AlexandriteFarming.lua) <-- Farms Alexandrites for ARR relic weapons
 
 ## Quest & Leveling [WIP]
 
