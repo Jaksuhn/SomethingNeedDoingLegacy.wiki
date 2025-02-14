@@ -89,6 +89,7 @@ There are some scripts that might not be included in the main repo, you can find
 ## Jokes/Misc 
 * [Dad Joke Script](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/Jokes.lua) <-- It's a jokes script, I hope you like dad jokes!
 * [Leylines Speach](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/Leylines%20Speech.lua) <-- You rememebr that meme speach about the BLM placing their Leylines?... yeah it's that.
+* [Alexandrite Farming](https://github.com/Jaksuhn/SomethingNeedDoing/blob/master/Community%20Scripts/Misc/AlexandriteFarming.lua) <-- Farms Alexandrites for ARR relic weapons
 
 ## Quest & Leveling [WIP]
 
