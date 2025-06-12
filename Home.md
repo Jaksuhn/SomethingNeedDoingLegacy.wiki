@@ -18,4 +18,6 @@ There are some scripts that might not be included in the main repo, you can find
 
 [Ice's Repo](https://github.com/LeontopodiumNivale14/SND-Scripts)
 
+[WigglyMuffin's Repo](https://github.com/WigglyMuffin/SNDScripts)
+
 [Callback Guide (What used to be pcalls)](https://github.com/Jaksuhn/SomethingNeedDoing/wiki/Callback-and-How-to-use-them)
